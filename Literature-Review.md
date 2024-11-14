@@ -1,10 +1,10 @@
 [Literature_Review_ReSort.docx](https://github.com/user-attachments/files/17745600/Literature_Review_ReSort.docx)
 
-### ## Abstract
+### Abstract
 
 This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like CNN and YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
 
-### ## 1. Introduction
+### 1. Introduction
 
 •	Importance of Recycling Processes and Current Challenges: Efficient waste management is critical for environmental sustainability, yet traditional recycling systems remain largely dependent on manual processes, which are time-consuming and error-prone. As cities continue to grow, the limitations of these systems particularly low recycling rates and high contamination in recycling streams underscore the need for smarter, automated solutions.
 
