@@ -4,103 +4,107 @@
 
 This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like CNN and YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
 
-1. Introduction
+### 1. Introduction
 
-•	Importance of Recycling Processes and Current Challenges: Efficient waste management is critical for environmental sustainability, yet traditional recycling systems remain largely dependent on manual processes, which are time-consuming and error-prone. As cities continue to grow, the limitations of these systems particularly low recycling rates and high contamination in recycling streams underscore the need for smarter, automated solutions.
+•	# Importance of Recycling Processes and Current Challenges: Efficient waste management is critical for environmental sustainability, yet traditional recycling systems remain largely dependent on manual processes, which are time-consuming and error-prone. As cities continue to grow, the limitations of these systems particularly low recycling rates and high contamination in recycling streams underscore the need for smarter, automated solutions.
 
-•	Objective of ReSort: Our team’s project, ReSort, addresses these challenges by developing an intelligent recycling system that uses sensors and machine learning algorithms to automatically sort waste. By integrating this system with a user-friendly interface, we aim to optimize recycling processes, increase sorting accuracy, and ultimately contribute to more sustainable waste management practices.
+•	# Objective of ReSort: Our team’s project, ReSort, addresses these challenges by developing an intelligent recycling system that uses sensors and machine learning algorithms to automatically sort waste. By integrating this system with a user-friendly interface, we aim to optimize recycling processes, increase sorting accuracy, and ultimately contribute to more sustainable waste management practices.
 
-•	Contribution to the Literature: The ReSort project introduces a comprehensive, AI-powered approach to waste sorting. This system has the potential to provide valuable insights into automated recycling solutions and serves as a reference for researchers and practitioners interested in sustainable urban waste management.
+•	# Contribution to the Literature: The ReSort project introduces a comprehensive, AI-powered approach to waste sorting. This system has the potential to provide valuable insights into automated recycling solutions and serves as a reference for researchers and practitioners interested in sustainable urban waste management.
 
-2.Project Aim and Contributions
+### 2.Project Aim and Contributions
 One of the biggest environmental challenges faced by modern societies is the efficiency of waste management and recycling processes. Traditional waste management systems mostly rely on manual processing, leading to wasted time and resources. Moreover, manual classification processes increase the likelihood of errors, resulting in recyclable materials being miscategorized and entering the wrong waste streams. Therefore, smarter and automated solutions for sustainable waste management are becoming increasingly essential. Our project, the Intelligent Recycling System, presents an innovative approach to addressing these environmental challenges. The project aims to develop a system capable of automatically detecting and separating waste into categories such as metal, plastic, paper, and organic materials and optimizing the recycling process. Using a series of sensors, image processing algorithms, machine learning models, and mechanical separation systems (conveyor belts, robotic arms), this smart system is designed to automatically classify and sort waste based on its type.
 
 ## Project Aim
 
-•	Improving Classification Accuracy: The intelligent recycling system will reduce sorting errors by accurately classifying waste into categories like metal, plastic, paper, and organic materials. This minimizes potential waste stream contamination and ensures that each type of waste is directed to the most appropriate recycling process.
+•	# Improving Classification Accuracy: The intelligent recycling system will reduce sorting errors by accurately classifying waste into categories like metal, plastic, paper, and organic materials. This minimizes potential waste stream contamination and ensures that each type of waste is directed to the most appropriate recycling process.
 
-•	Saving Time and Labor Costs: Traditional waste management processes are time-consuming and labor-intensive. Our project seeks to automate this process, saving time and reducing the need for manual labor, which is particularly beneficial in densely populated cities where efficiency is crucial.
+•	# Saving Time and Labor Costs: Traditional waste management processes are time-consuming and labor-intensive. Our project seeks to automate this process, saving time and reducing the need for manual labor, which is particularly beneficial in densely populated cities where efficiency is crucial.
 
-•	Contributing to Sustainable Waste Management: By offering smart solutions to achieve sustainability goals, our project will facilitate the transformation of waste into reusable materials, reducing environmental impact, conserving natural resources, and ultimately increasing recycling rates.
+•	# Contributing to Sustainable Waste Management: By offering smart solutions to achieve sustainability goals, our project will facilitate the transformation of waste into reusable materials, reducing environmental impact, conserving natural resources, and ultimately increasing recycling rates.
 
-•	Data-Driven Improvement and Adaptation: The system will continuously improve itself through data collected from sensors and machine learning algorithms. For instance, the algorithms can adapt to variations in waste types generated by users, enhancing classification accuracy. Additionally, user habits and waste type data can be analyzed to make strategic decisions regarding recycling processes.
+•	# Data-Driven Improvement and Adaptation: The system will continuously improve itself through data collected from sensors and machine learning algorithms. For instance, the algorithms can adapt to variations in waste types generated by users, enhancing classification accuracy. Additionally, user habits and waste type data can be analyzed to make strategic decisions regarding recycling processes.
 
 ## Project Contributions
 Once implemented, our project will provide environmental, economic, and social benefits, including:
-## Environmental Contributions
+# Environmental Contributions
 •	Reducing Classification Errors: Accurate waste sorting will ensure that recyclable materials are efficiently directed to the recycling process, increasing recycling rates and reducing the environmental burden on nature.
 •	Lowering Carbon Footprint: Higher recycling rates will reduce the amount of waste sent to landfills and cut down on carbon emissions from waste incineration.
 •	Conserving Natural Resources: By correctly sorting waste types, recycled materials can be reused in production, decreasing the consumption of natural resources.
 
-Economic Contributions
+# Economic Contributions
 •	Reducing Labor Costs: Automated waste classification will reduce the need for manual sorting, saving on labor costs.
 •	Enhancing Efficiency: Faster recycling processes allow for more waste to be processed in a shorter time, increasing facility efficiency and economic gains.
 •	Creating Economic Value from Waste: Sorted waste can be processed into high-value recycled materials, benefiting the recycling industry.
-Social Contributions
+# Social Contributions
 •	Raising User Awareness: This project will help individuals better understand the importance of recycling and increase awareness of proper waste sorting. A user-friendly interface will also encourage the use of the system.
 •	Potential for Smart City Applications: Intelligent recycling systems can be integrated into smart city projects, enhancing the environmental performance of urban areas by increasing recycling rates.
 •	Educational Opportunities: The project can help users develop good waste-sorting habits, contributing to higher recycling rates in the long term.
 
-Contributions to Research and Technology Development
+# Contributions to Research and Technology Development
 •	Advancements in Artificial Intelligence and Sensor Technologies: This project will serve as a valuable case study for integrating artificial intelligence and sensor technologies. The developed model and technologies can inspire other waste management projects, contributing to more advanced waste-sorting technologies.
 •	Academic Contributions: The project will serve as a significant reference in the literature on waste management and AI-powered recycling systems, guiding future studies and research in sustainable waste management.
 
-3.Limitations of Current Systems
+### 3.Limitations of Current Systems
 Traditional recycling and waste management systems rely on manual labor processes, which present several limitations in terms of sustainable waste management and environmental impact. These limitations result in low recycling rates, insufficient classification accuracy, lack of operational efficiency, and high labor costs. Particularly in large cities and densely populated areas, these issues become more prominent, emphasizing the need for more effective and intelligent systems.
-•	Inefficiency of Manual Sorting: In conventional waste management systems, sorting for recycling is largely done by hand. This method is prone to errors and leads to low classification accuracy. In particular, users often misclassify waste, which disrupts the recycling process. Misclassification makes it challenging to recover recyclable materials and ultimately reduces overall recycling rates.
+•	# Inefficiency of Manual Sorting: In conventional waste management systems, sorting for recycling is largely done by hand. This method is prone to errors and leads to low classification accuracy. In particular, users often misclassify waste, which disrupts the recycling process. Misclassification makes it challenging to recover recyclable materials and ultimately reduces overall recycling rates.
 
-•	Time and Cost Inefficiencies: Manual operations require significant labor resources when applied on a large scale, leading to substantial increases in waste management costs. Additionally, due to the slow pace of sorting processes, it becomes difficult to handle large quantities of waste within a short time frame. This decreases operational efficiency in waste management and hampers the effective management of high waste inflows.
+•	# Time and Cost Inefficiencies: Manual operations require significant labor resources when applied on a large scale, leading to substantial increases in waste management costs. Additionally, due to the slow pace of sorting processes, it becomes difficult to handle large quantities of waste within a short time frame. This decreases operational efficiency in waste management and hampers the effective management of high waste inflows.
 
-•	Low Recycling Rates: Misclassification by users and insufficient sorting processes lead to low recycling rates. Recyclable materials that mix with organic waste often become contaminated and unsuitable for recycling. This causes recyclable waste to blend into the general waste stream, negatively impacting the recovery rate.
+•	# Low Recycling Rates: Misclassification by users and insufficient sorting processes lead to low recycling rates. Recyclable materials that mix with organic waste often become contaminated and unsuitable for recycling. This causes recyclable waste to blend into the general waste stream, negatively impacting the recovery rate.
 
-•	Insufficient Technology and Lack of Automation: Most current recycling systems are limited in terms of technology and have low levels of automation. These systems typically lack sensor and AI-driven solutions that could automate sorting and separation processes. The lack of automation restricts both the accuracy and speed of processes, which leads to performance issues, especially in large-scale facilities.
+•	# Insufficient Technology and Lack of Automation: Most current recycling systems are limited in terms of technology and have low levels of automation. These systems typically lack sensor and AI-driven solutions that could automate sorting and separation processes. The lack of automation restricts both the accuracy and speed of processes, which leads to performance issues, especially in large-scale facilities.
 
-•	Environmental Impact and Sustainability Challenges: The slow and error-prone nature of manual processes reduces the efficiency of the recycling process, increasing the environmental impact. Misclassification or loss of recyclable materials during processing results in more waste being left in nature. This leads to higher carbon emissions and greater consumption of natural resources, creating a major barrier to sustainable waste management.
+•	# Environmental Impact and Sustainability Challenges: The slow and error-prone nature of manual processes reduces the efficiency of the recycling process, increasing the environmental impact. Misclassification or loss of recyclable materials during processing results in more waste being left in nature. This leads to higher carbon emissions and greater consumption of natural resources, creating a major barrier to sustainable waste management.
 
-4.Machine Learning and Sensor Technologies
+### 4.Machine Learning and Sensor Technologies
 In our Intelligent Recycling System project, we leverage machine learning algorithms and sensor technologies to accurately classify waste. Machine learning enables the quick and accurate categorization of waste using image processing-based classification algorithms, while various sensors detect the physical and chemical properties of the waste, supporting the machine learning algorithms. The integration of these two technologies aims to improve the efficiency and accuracy of waste management processes.
 
-4.1. Machine Learning Technologies
+## 4.1. Machine Learning Technologies
 Machine learning is primarily used in the waste sorting process for image classification and object recognition. Deep learning algorithms allow for the automatic recognition and classification of waste types, helping make the recycling process more efficient.
 
-Convolutional Neural Networks (CNN)
+# Convolutional Neural Networks (CNN)
 •	CNN algorithms are used to learn the visual features of waste, such as color, shape, or texture, to predict whether the waste is plastic, paper, or metal.
 •	Application Example: When analyzing an image of waste, the waste sorting system can use a CNN model to accurately determine the category of the waste.
 
-YOLO (You Only Look Once)
+# YOLO (You Only Look Once)
 •	The YOLO algorithm is highly effective and fast for real-time object detection and classification. YOLO can simultaneously recognize multiple objects in an image, enabling real-time categorization of waste moving on a conveyor belt.
 •	Application Example: Using YOLO, multiple waste objects (such as plastic bottles, metal cans) in an image captured by the camera can be detected and accurately classified simultaneously.
 
-Data Augmentation and Transfer Learning
+# Data Augmentation and Transfer Learning
 •	Data Augmentation: This involves applying transformations such as rotation, cropping, and zooming to diversify the training data. This helps the model recognize images from different perspectives.
 •	Transfer Learning: A pre-trained model is fine-tuned on a new dataset, which can accelerate training and improve accuracy for our project.
-Optimization and Loss Functions
+
+# Optimization and Loss Functions
 •	Adam Optimization: This optimizer helps the model learn faster and improve classification accuracy.
 •	Loss Function: sparse_categorical_crossentropy is used as the loss function to minimize classification errors.
 These machine learning algorithms speed up the waste sorting process and improve classification accuracy, contributing to the efficiency of the recycling process
 
-4.2. Sensor Technologies
+## 4.2. Sensor Technologies
 Various sensor technologies are used to support machine learning algorithms. These sensors detect the physical and chemical properties of the waste, providing additional information to the machine learning models and enhancing the accuracy of the classification process.
 
-Optical Sensors and Cameras
+# Optical Sensors and Cameras
 •	Optical sensors: analyze the color and surface texture of the waste to predict its type.
 
 •	Camera modules provide data for image processing algorithms, allowing for object detection in the image. For example, plastic bottles, metal cans, and paper-based waste can be analyzed and classified with optical sensors.
 
-Metal Sensors (Inductive Sensors)
+# Metal Sensors (Inductive Sensors)
 •	Inductive sensors detect metal-containing waste by generating a signal when they sense metal, allowing easy separation of metal from non-metal waste.
 •	Application Example: Metal cans moving on a conveyor belt can be detected by inductive sensors and classified as metal by the machine learning model.
-Moisture Sensors
+
+# Moisture Sensors
 •	Moisture sensors measure the water content of the waste, facilitating the separation of organic from inorganic waste. Organic waste typically has a higher moisture content, helping classify it accurately.
 •	Application Example: A waste item with high moisture content can be classified as organic waste.
-Color Sensors
+
+# Color Sensors
 •	Color sensors enable color-based classification, particularly for types of plastics.
 •	Application Example: Color sensors can differentiate green, blue, or transparent plastics to sort them into distinct categories.
-Weight Sensors (Load Cell)
+
+# Weight Sensors (Load Cell)
 •	Weight sensors measure the mass of waste, providing an additional attribute for classification. For example, large and heavy items can be classified into a separate category.
 •	Application Example: Heavy objects like full plastic bottles or metal cans can be detected and classified by weight sensors.
 
-Ultrasonic Sensors
+# Ultrasonic Sensors
 •	Ultrasonic sensors are used to measure the size or height of the waste. These sensors measure the distance of waste on the conveyor belt, helping determine the type of waste.
 •	Application Example: Large-sized waste items can be detected by the ultrasonic sensor and tagged as bulk waste.
 
@@ -108,36 +112,40 @@ Machine learning algorithms and sensor technologies provide a complementary stru
 
 This combination provides an effective solution for increasing recycling efficiency, reducing labor costs, and minimizing environmental impacts, especially in large facilities or densely populated cities.
 
-5.Future Research Opportunities
+### 5.Future Research Opportunities
 Our Intelligent Recycling System project combines machine learning and sensor technologies to make recycling processes more efficient and sustainable. However, there are still many areas to explore in waste management to develop fully autonomous systems and enable these technologies to be applied on a larger scale. Future research can focus on reducing environmental impacts, increasing operational efficiency, and enhancing user experience by implementing more advanced technologies in recycling systems. Our Intelligent Recycling System project combines machine learning and sensor technologies to make recycling processes more efficient and sustainable. However, there are still many areas to explore in waste management to develop fully autonomous systems and enable these technologies to be applied on a larger scale. Future research can focus on reducing environmental impacts, increasing operational efficiency, and enhancing user experience by implementing more advanced technologies in recycling systems.
 
-Advanced Sensor and Data Analytics Technologies
+## Advanced Sensor and Data Analytics Technologies
 •	In the future, recycling systems could incorporate sensors with more precise data collection and analysis capabilities. For example, smart sensors that detect the chemical composition of waste or near-infrared (NIR) spectrum analysis technologies could be explored. Such sensors would enable more detailed classification based on the chemical composition of waste types, enhancing accuracy in recycling processes.
 
-Improvement of Deep Learning Models
+## Improvement of Deep Learning Models
 •	More complex and advanced learning models could be developed to improve classification accuracy. Specifically, transformer-based models and more sophisticated CNN architectures can more accurately identify waste types in recycling systems. Additionally, developing lightweight AI models that can operate on low-cost hardware would make these systems more widely applicable.
 
 •	IoT (Internet of Things) and cloud-based data management can enable remote monitoring and management of recycling systems. Data collected from recycling facilities could be stored in the cloud for analysis, allowing for customized reports for each facility. At the same time, system performance can be monitored, improving waste management processes at each recycling facility.
 
-User Behavior and Educational Programs
+## User Behavior and Educational Programs
 •	To increase recycling efficiency, more research could be conducted on user habits and behaviors. For example, educational programs or incentive systems could be developed to encourage users to adopt correct waste-sorting habits. Such research would enhance public contributions to recycling processes, allowing waste management systems to operate more effectively.
-Research on Energy Efficiency in Recycling Systems
+
+## Research on Energy Efficiency in Recycling Systems
 •	Research can be conducted on improving energy efficiency in recycling processes to minimize energy consumption. For example, by developing low-energy-consuming sensors or algorithms, the carbon footprint of recycling facilities could be reduced. This could be a significant step toward achieving environmental sustainability goals.
-Fully Autonomous Recycling Facilities
+
+## Fully Autonomous Recycling Facilities
 •	Future research could focus on the development of fully autonomous recycling facilities that require no human intervention. In such facilities, AI-powered robotic systems and automated sorting systems could independently handle waste sorting, processing, and recovery. Such an autonomous system would reduce operational costs while increasing classification accuracy and recycling rates.
-Smart City Integrations
+
+## Smart City Integrations
 •	Intelligent recycling systems could be integrated into future smart city projects. In this way, waste management processes in each city could be interconnected and managed through a single system. Recycling systems integrated with smart city applications could increase recycling efficiency and minimize environmental impact.
-AI-Driven Data Analysis and Prediction Models
+
+## AI-Driven Data Analysis and Prediction Models
 •	AI models capable of predicting waste amounts and types could be developed using data collected from recycling systems. Such data analysis could be used to optimize operational processes in recycling facilities and develop waste management strategies. Additionally, user behavior could be predicted to improve recycling rates, allowing for strategic decision-making.
 
 These future research opportunities promote the use of innovative technologies in waste management and recycling processes. Research into topics such as advanced sensor technologies, machine learning, and user behavior analysis could increase the accuracy, efficiency, and sustainability of recycling systems. This, in turn, can help reduce environmental impact and conserve natural resources.
 
-6. Conclusion
-•	Contributions of ReSort: Our project, ReSort, offers a unique approach to recycling that incorporates advanced sensor technologies and machine learning to enhance sorting accuracy. By making the recycling process more efficient and accessible, we hope to contribute to higher recycling rates and greater environmental sustainability.
+### 6. Conclusion
+•	# Contributions of ReSort: Our project, ReSort, offers a unique approach to recycling that incorporates advanced sensor technologies and machine learning to enhance sorting accuracy. By making the recycling process more efficient and accessible, we hope to contribute to higher recycling rates and greater environmental sustainability.
 
-•	Recommendations for Future Research: Our findings suggest that further research should focus on improving public education around recycling practices, as well as developing more advanced sensor and data analytics solutions for waste management systems. ReSort serves as a foundation for these future explorations, with the goal of advancing both research and practical applications in sustainable waste management.
+•	# Recommendations for Future Research: Our findings suggest that further research should focus on improving public education around recycling practices, as well as developing more advanced sensor and data analytics solutions for waste management systems. ReSort serves as a foundation for these future explorations, with the goal of advancing both research and practical applications in sustainable waste management.
 
-7. References
+### 7. References
 1.	M. J. Ahmed, Z. Mehmood, S. Ullah, M. Imran, M. S. Hossain, and G. Muhammad, "Efficient Garbage Classification Model Using Deep Learning Approach," IEEE Access, vol. 7, pp. 103587–103595, 2019. Available: https://ieeexplore.ieee.org/document/8704146
 2.	A. S. Mahmood, A. Basiri, H. Haghshenas, and J. Belz, "A Sensor-Based Automatic Waste Classification System Using Convolutional Neural Networks," Sensors, vol. 24, no. 19, pp. 6434, 2024. Available: https://www.mdpi.com/1424-8220/24/19/6434
 3.	Z. Zhang, D. Weng, H. Wang, and C. Liu, "Intelligent Waste Sorting Using Convolutional Neural Network," IEEE Access, vol. 8, pp. 77238–77247, 2020. Available: https://ieeexplore.ieee.org/document/9203665
