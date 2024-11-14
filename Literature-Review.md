@@ -4,8 +4,11 @@ Abstract
 This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like CNN and YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
 
 1. Introduction
+
 •	Importance of Recycling Processes and Current Challenges: Efficient waste management is critical for environmental sustainability, yet traditional recycling systems remain largely dependent on manual processes, which are time-consuming and error-prone. As cities continue to grow, the limitations of these systems particularly low recycling rates and high contamination in recycling streams underscore the need for smarter, automated solutions.
+
 •	Objective of ReSort: Our team’s project, ReSort, addresses these challenges by developing an intelligent recycling system that uses sensors and machine learning algorithms to automatically sort waste. By integrating this system with a user-friendly interface, we aim to optimize recycling processes, increase sorting accuracy, and ultimately contribute to more sustainable waste management practices.
+
 •	Contribution to the Literature: The ReSort project introduces a comprehensive, AI-powered approach to waste sorting. This system has the potential to provide valuable insights into automated recycling solutions and serves as a reference for researchers and practitioners interested in sustainable urban waste management.
 
 2.Project Aim and Contributions
