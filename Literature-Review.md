@@ -1,10 +1,10 @@
 [Literature_Review_ReSort.docx](https://github.com/user-attachments/files/17745600/Literature_Review_ReSort.docx)
 
-### Abstract
+Abstract
 
 This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like CNN and YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
 
-### 1. Introduction
+1. Introduction
 
 •	Importance of Recycling Processes and Current Challenges: Efficient waste management is critical for environmental sustainability, yet traditional recycling systems remain largely dependent on manual processes, which are time-consuming and error-prone. As cities continue to grow, the limitations of these systems particularly low recycling rates and high contamination in recycling streams underscore the need for smarter, automated solutions.
 
@@ -12,7 +12,7 @@ This project aims to develop an Intelligent Recycling System that leverages mach
 
 •	Contribution to the Literature: The ReSort project introduces a comprehensive, AI-powered approach to waste sorting. This system has the potential to provide valuable insights into automated recycling solutions and serves as a reference for researchers and practitioners interested in sustainable urban waste management.
 
-### ## 2.Project Aim and Contributions
+2.Project Aim and Contributions
 One of the biggest environmental challenges faced by modern societies is the efficiency of waste management and recycling processes. Traditional waste management systems mostly rely on manual processing, leading to wasted time and resources. Moreover, manual classification processes increase the likelihood of errors, resulting in recyclable materials being miscategorized and entering the wrong waste streams. Therefore, smarter and automated solutions for sustainable waste management are becoming increasingly essential. Our project, the Intelligent Recycling System, presents an innovative approach to addressing these environmental challenges. The project aims to develop a system capable of automatically detecting and separating waste into categories such as metal, plastic, paper, and organic materials and optimizing the recycling process. Using a series of sensors, image processing algorithms, machine learning models, and mechanical separation systems (conveyor belts, robotic arms), this smart system is designed to automatically classify and sort waste based on its type.
 
 ## Project Aim
