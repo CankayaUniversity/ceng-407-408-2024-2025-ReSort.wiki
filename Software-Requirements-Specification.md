@@ -22,7 +22,7 @@
 3.	Al Mamun, M., et al. IoT-based waste management system.
 1.5 Overview of the Document
         The document is divided into high-level descriptions (Overall Description) and detailed technical specifications (Requirements Specification). These sections cater to stakeholders and technical teams, ensuring all aspects of ReSort's design and functionality are clearly defined.
-2. 	OVERALL DESCRIPTION
+# 2. 	OVERALL DESCRIPTION
 2.1 Product Perspective
         The ReSort Intelligent Recycling System is a comprehensive solution designed to revolutionize waste management through automation and intelligence. The system integrates IoT devices, machine learning algorithms, and a user-friendly interface to enhance recycling processes. ReSort replaces or complements traditional manual sorting systems by providing a scalable, accurate, and efficient method of waste classification.
 Key Components:
@@ -127,7 +127,7 @@ User Needs and Preferences:
 •	Government Policies: Compliance with local waste management regulations will affect system deployment and functionality.
 
 
-3. 	REQUIREMENTS SPECIFICATION
+# 3. 	REQUIREMENTS SPECIFICATION
 3.1 External Interface Requirements
 1.	User Interfaces:
 •	Web app with interactive dashboards.
