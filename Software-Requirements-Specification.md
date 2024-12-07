@@ -319,20 +319,6 @@ This use case diagram represents the Recycling System Workflow. It involves two 
 
 ### 3.2.4 Comprehensive Recycling System Operations
 
-#### Use Case:
-- Submit Waste
-- Classify Waste
-- Notify Hazardous Material
-- Perform System Maintenance
-- Manage User Data
-- Generate Recycling Report
-
-#### Diagram:
-![image](https://github.com/user-attachments/assets/32885db1-68af-408e-b23c-fffdeaf5694a)
-
-
-### 3.2.4 Comprehensive Recycling System Operations
-
 #### Diagram:
 ![image](https://github.com/user-attachments/assets/01a643a6-806d-4c1a-8ed3-bb1ee87f65b7)
 **Brief Description**:  
