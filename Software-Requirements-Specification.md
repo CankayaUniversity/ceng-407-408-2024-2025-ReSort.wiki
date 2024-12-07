@@ -84,17 +84,17 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 4. **Backlog Management**:
    - The product backlog will prioritize high-impact features, including sensor integration, machine learning algorithms, and user feedback mechanisms.
    - Low-priority features (e.g., multi-language support, advanced analytics) will be addressed after the core functionalities are implemented.
- 5. **User Testing**:
-- Regular feedback will be gathered from pilot users, including households and municipal operators, during sprint reviews.
-- Insights from testing will inform refinements to the system's UI, classification algorithms, and data reporting tools.
+5. **User Testing**:
+   - Regular feedback will be gathered from pilot users, including households and municipal operators, during sprint reviews.
+   - Insights from testing will inform refinements to the system's UI, classification algorithms, and data reporting tools.
 
 6. **Continuous Integration and Deployment (CI/CD)**:
-- Automated pipelines will be established to ensure rapid integration of new code and features.
-- Regular deployment to staging environments will allow early detection of bugs or performance bottlenecks.
+   - Automated pipelines will be established to ensure rapid integration of new code and features.
+   - Regular deployment to staging environments will allow early detection of bugs or performance bottlenecks.
 
 7. **Energy Optimization Analytics**:
-- The system provides analytics on energy consumption patterns of IoT devices.
-- Administrators can use these insights to optimize device usage and reduce overall energy costs.
+   - The system provides analytics on energy consumption patterns of IoT devices.
+   - Administrators can use these insights to optimize device usage and reduce overall energy costs.
 
 ---
 
