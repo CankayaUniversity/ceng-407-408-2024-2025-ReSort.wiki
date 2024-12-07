@@ -7,16 +7,16 @@
         This document also aims to highlight the environmental benefits of the ReSort system, such as reducing landfill dependency and minimizing resource wastage by promoting efficient recycling processes. Furthermore, the system aims to foster environmental awareness among users by providing insightful data on their recycling habits and encouraging sustainable practices. These objectives align with global efforts to combat climate change and promote a circular economy.
 ## 1.2 Scope of Project
        ReSort aims to transform traditional waste sorting by implementing a smart, automated system. The project includes sensor and machine learning integration to accurately classify waste into predefined categories (e.g., plastic, metal, organic). It is designed for individual households, municipal recycling centres, and industrial users. The project aims not only to classify waste but also to increase recycling awareness of users. In addition, the system is planned to have an educational aspect. The system provides real-time feedback and analytics, offering environmental and operational benefits, including:
-* •	Reduced human error in sorting.
-* •	Increased recycling rates through accurate classification.
-* •	Scalable deployment across urban and rural settings.
+* 	Reduced human error in sorting.
+* 	Increased recycling rates through accurate classification.
+* 	Scalable deployment across urban and rural settings.
 
 ## 1.3 Glossary
-•	IoT (Internet of Things): Devices connected via the internet for data collection and communication.
-•	Machine Learning: Algorithms enabling the system to classify waste more accurately over time.
-•	Sensors: Devices that measure specific waste properties, such as material type, weight, and shape.
-•	User Interface (UI): Dashboard or app where users interact with the system.
-•	Real-Time Feedback: Instant notifications or results provided to users based on their interactions with the system.
+* 	IoT (Internet of Things): Devices connected via the internet for data collection and communication.
+* 	Machine Learning: Algorithms enabling the system to classify waste more accurately over time.
+* 	Sensors: Devices that measure specific waste properties, such as material type, weight, and shape.
+* 	User Interface (UI): Dashboard or app where users interact with the system.
+* 	Real-Time Feedback: Instant notifications or results provided to users based on their interactions with the system.
 ## 1.4 References
 1.	Krizhevsky, A., et al. ImageNet classification with deep convolutional neural networks.
 2.	Redmon, J., & Farhadi, A. YOLOv3: An incremental improvement.
