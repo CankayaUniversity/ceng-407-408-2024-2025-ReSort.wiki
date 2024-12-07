@@ -21,10 +21,10 @@
 1.	Krizhevsky, A., et al. ImageNet classification with deep convolutional neural networks.
 2.	Redmon, J., & Farhadi, A. YOLOv3: An incremental improvement.
 3.	Al Mamun, M., et al. IoT-based waste management system.
-1.5 Overview of the Document
+## 1.5 Overview of the Document
         The document is divided into high-level descriptions (Overall Description) and detailed technical specifications (Requirements Specification). These sections cater to stakeholders and technical teams, ensuring all aspects of ReSort's design and functionality are clearly defined.
 # 2. 	OVERALL DESCRIPTION
-2.1 Product Perspective
+## 2.1 Product Perspective
         The ReSort Intelligent Recycling System is a comprehensive solution designed to revolutionize waste management through automation and intelligence. The system integrates IoT devices, machine learning algorithms, and a user-friendly interface to enhance recycling processes. ReSort replaces or complements traditional manual sorting systems by providing a scalable, accurate, and efficient method of waste classification.
 Key Components:
 1.	IoT Sensors and Cameras:
@@ -45,7 +45,7 @@ Key Benefits:
 •	Reduces manual sorting effort and human error.
 •	Increases recycling rates by automating accurate waste classification.
 •	Provides users with actionable feedback and progress insights.
-2.1.1. Development Methodology
+### 2.1.1. Development Methodology
         The development of the ReSort Intelligent Recycling System will follow the Agile Scrum methodology, ensuring iterative progress and adaptability to evolving requirements. Scrum is chosen due to its flexibility and emphasis on regular feedback, which is essential for aligning the system’s functionality with user needs and technological advancements.
 Key Elements of the Methodology:
 1.	Sprint Planning:
@@ -79,8 +79,8 @@ Advantages of Scrum for ReSort:
 •	Efficiency: Continuous testing and integration minimize downtime and ensure the delivery of a high-quality product.
 •	Early Identification and Mitigation of Risks: Through regular sprint reviews and retrospectives, potential risks, such as integration challenges with IoT devices or delays in machine learning model training, are identified early and addressed proactively.
 
-2.2 User Characteristics
-2.2.1. Primary User Groups:
+## 2.2 User Characteristics
+### 2.2.1. Primary User Groups:
 1.	Household Users:
 •	Individuals aiming to improve personal recycling habits using automated systems.
 •	No technical expertise required; simple, guided interfaces ensure ease of use.
@@ -116,7 +116,7 @@ User Needs and Preferences:
 •	Ability to manage large amounts of waste generated during events with real-time sorting and notifications for bin replacements.
 •	Summary reports showing the amount of waste sorted, recycled, and overall environmental impact for post-event reviews.
 •	A simple interface for temporary staff to monitor and manage the system without extensive training.
-2.3 Assumptions and Dependencies
+## 2.3 Assumptions and Dependencies
 1.	System Assumptions:
 •	Reliable internet connectivity is available for real-time data transmission between IoT devices and cloud storage.
 •	All deployed sensors and cameras are maintained and calibrated periodically.
@@ -129,7 +129,7 @@ User Needs and Preferences:
 
 
 # 3. 	REQUIREMENTS SPECIFICATION
-3.1 External Interface Requirements
+## 3.1 External Interface Requirements
 1.	User Interfaces:
 •	Web app with interactive dashboards.
 •	Mobile app for real-time notifications.
@@ -139,8 +139,8 @@ User Needs and Preferences:
 •	Integration with cloud platforms for storage and AI processing.
 4.	Communication Interfaces:
 •	Data transmitted via MQTT protocol over Wi-Fi.
-3.2	 Functional Requirements
-3.2.1. Sensor Malfunction Detection and Resolution:
+## 3.2	 Functional Requirements
+### 3.2.1. Sensor Malfunction Detection and Resolution:
 Use Case:
 •	Detect Sensor Malfunction
 •	Log Error
@@ -161,7 +161,7 @@ Review and Resolve Issue:
 The administrator accesses a control panel to review the reported error. The administrator analyzes the sensor’s condition and develops solutions. The resolution might involve manually fixing, restarting, or replacing the sensor.
 Resolves Issue:
 The administrator takes necessary actions to resolve the malfunction. Once the issue is resolved, the system updates the status to "active" and resumes monitoring.
-3.2.2. Maintenance Scheduling and Approval Process:
+### 3.2.2. Maintenance Scheduling and Approval Process:
 Use Case:
 •	Predict Maintenance Needs
 •	Suggest Schedule
@@ -180,7 +180,7 @@ Approve Schedule:
 The administrator reviews the suggested schedule. The administrator can: Confirm the schedule as it is. Modify the schedule (e.g., change the date or include additional components). 
 Confirm/Modify Schedule: 
 Once the administrator finalizes the schedule, it is stored in the system's calendar for execution. The maintenance team is notified based on the approved schedule.
-3.2.3. Recycling Workflow and System Monitoring:
+### 3.2.3. Recycling Workflow and System Monitoring:
 Use Case:
 •	Deposit Waste
 •	Identify Materials
@@ -207,7 +207,7 @@ Generate Efficiency Report:
 Actor: Supervisor Based on collected data, the system generates detailed reports highlighting: Volume of materials processed. 
 Recycling efficiency. 
 Error rates and flagged items.
-3.2.4. Comprehensive Recycling System Operations:
+### 3.2.4. Comprehensive Recycling System Operations:
 
 Use Case:
 •	Submit Waste
@@ -239,7 +239,7 @@ Total waste processed.
 Classification accuracy. 
 Recycling efficiency metrics. 
 These reports help the administrator evaluate system performance and identify areas for improvement.
-3.2.5. Integrated Recycling and System Monitoring Workflow:
+### 3.2.5. Integrated Recycling and System Monitoring Workflow:
 
 Use Case:
 •	Deposit Waste
@@ -270,43 +270,43 @@ Amount of waste processed.
 Classification accuracy. 
 Percentage of flagged non-recyclable items. 
 These reports help the supervisor evaluate system performance and improve processes.
-3.3 Performance Requirements
-3.3.1. Accuracy:
+## 3.3 Performance Requirements
+### 3.3.1. Accuracy:
 •	The classification system must achieve an accuracy rate of 90% or higher under optimal conditions.
-3.3.2. Latency:
+### 3.3.2. Latency:
 •	The system should provide classification results within 2 seconds of waste detection.
-3.3.3. Scalability:
+### 3.3.3. Scalability:
 •	Must support up to 10,000 IoT devices operating simultaneously in municipal setups.
 •	Capable of handling up to 1 TB of daily data from sensors and cameras.
-3.3.4. Reliability:
+### 3.3.4. Reliability:
 •	Ensure 99.9% uptime for critical deployments in municipal waste management.
-3.3.5. Energy Efficiency:
+### 3.3.5. Energy Efficiency:
 •	IoT devices should consume no more than 5 watts of power during operation to ensure energy-efficient usage across large-scale deployments.
-3.4 Software System Attributes
-3.4.1. Portability:
+## 3.4 Software System Attributes
+### 3.4.1. Portability:
 •	The system should run on multiple IoT platforms, including Raspberry Pi and Arduino.
 •	The mobile and web applications must be compatible with major operating systems (iOS, Android, Windows, and macOS).
-3.4.2. Usability:
+### 3.4.2. Usability:
 •	User interfaces should be intuitive, requiring minimal training for household users and administrators.
 •	Include accessibility features such as voice assistance and high-contrast modes for visually impaired users.
-3.4.3. Security:
+### 3.4.3. Security:
 •	Protect user data using AES-256 encryption.
 •	Secure communication between IoT devices and cloud servers with SSL/TLS protocols.
-3.4.4. Maintainability:
+### 3.4.4. Maintainability:
 •	The system must support over-the-air (OTA) updates for software patches and feature enhancements.
 •	Provide detailed logs for troubleshooting and system diagnostics.
-3.5 Safety Requirements
-  3.5.1 Hardware Safety:
+## 3.5 Safety Requirements
+###   3.5.1 Hardware Safety:
 •	IoT devices, including sensors and cameras, should be housed in tamper-resistant and weatherproof enclosures.
 •	Ensure electrical safety standards are met to prevent user injuries or equipment damage.
-  3.5.2 User Safety:
+###   3.5.2 User Safety:
 •	Display warnings for hazardous materials, such as batteries or chemicals, to guide users on proper disposal methods.
-  3.5.3 Data Safety:
+###   3.5.3 Data Safety:
 •	Ensure user data privacy through GDPR-compliant practices.
 •	Allow users to view and delete their stored data upon request.
-3.5.4 Emergency Shutdown:
+### 3.5.4 Emergency Shutdown:
 •	The system must include an emergency shutdown feature to deactivate all IoT devices in case of fire, electrical hazards, or other emergencies, ensuring user safety and preventing equipment damage.
-3.6 Environmental Impact
+## 3.6 Environmental Impact
 The Intelligent Recycling System is designed to significantly reduce the environmental footprint associated with waste management by leveraging automation and advanced classification technologies. The system’s impact can be measured in several key areas:
 
 1.	Reduction in Landfill Waste:
