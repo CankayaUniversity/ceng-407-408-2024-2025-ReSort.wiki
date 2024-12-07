@@ -1,8 +1,8 @@
 [ReSort-SRS.pdf](https://github.com/user-attachments/files/18048291/ReSort-SRS.pdf)
 
 
-1. 	INTRODUCTION
-1.1 Purpose
+1. 	# INTRODUCTION
+1.1 ## Purpose
         This document describes the specifications for the ReSort project, an intelligent recycling system designed to automate the sorting of recyclable materials using IoT devices, sensors, and machine learning algorithms. The purpose of this document is to define the system requirements for developers and stakeholders and to ensure alignment with project goals, including increased recycling efficiency and reduced waste misclassification.
         This document also aims to highlight the environmental benefits of the ReSort system, such as reducing landfill dependency and minimizing resource wastage by promoting efficient recycling processes. Furthermore, the system aims to foster environmental awareness among users by providing insightful data on their recycling habits and encouraging sustainable practices. These objectives align with global efforts to combat climate change and promote a circular economy.
 1.2 Scope of Project
