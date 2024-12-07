@@ -10,13 +10,13 @@
 •	Reduced human error in sorting.
 •	Increased recycling rates through accurate classification.
 •	Scalable deployment across urban and rural settings.
-1.3 Glossary
+## 1.3 Glossary
 •	IoT (Internet of Things): Devices connected via the internet for data collection and communication.
 •	Machine Learning: Algorithms enabling the system to classify waste more accurately over time.
 •	Sensors: Devices that measure specific waste properties, such as material type, weight, and shape.
 •	User Interface (UI): Dashboard or app where users interact with the system.
 •	Real-Time Feedback: Instant notifications or results provided to users based on their interactions with the system.
-1.4 References
+## 1.4 References
 1.	Krizhevsky, A., et al. ImageNet classification with deep convolutional neural networks.
 2.	Redmon, J., & Farhadi, A. YOLOv3: An incremental improvement.
 3.	Al Mamun, M., et al. IoT-based waste management system.
