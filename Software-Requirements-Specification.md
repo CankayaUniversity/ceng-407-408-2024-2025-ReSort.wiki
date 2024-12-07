@@ -158,7 +158,7 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
    - Capability to export recycling data for academic analysis or reports.
    - A plug-and-play system that can be easily deployed in classrooms or labs without technical expertise.
 
- 5. **Event Organizers**:
+5. **Event Organizers**:
    - A lightweight and easily transportable system that can be installed and removed quickly at event venues.
    - Ability to manage large amounts of waste generated during events with real-time sorting and notifications for bin replacements.
    - Summary reports showing the amount of waste sorted, recycled, and overall environmental impact for post-event reviews.
