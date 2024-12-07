@@ -216,3 +216,303 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 ### User Needs and Preferences (Additional Notes):
 - **Government Policies**: Compliance with local waste management regulations will affect system deployment and functionality.
 
+### 3.2.1 Sensor Malfunction Detection and Resolution
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/95fd1bf2-a84e-43dd-bd4b-8a3396d739d7)
+**Brief Description**:  
+This use case diagram outlines the processes involved in an Intelligent Recycling System, focusing on detecting sensor malfunctions, logging errors, and resolving issues. When the system detects a sensor malfunction, it logs the issue and notifies the administrator. The administrator reviews the reported problem and resolves it.
+
+#### Initial Step by Step Description:
+
+1. **Detect Sensor Malfunction**:  
+   The system continuously monitors the functionality of sensors. If a malfunction is detected (e.g., no data received or incorrect data), the process is initiated.
+
+2. **Log Error**:  
+   The system logs the detected sensor malfunction as an error in the system’s error log. The recorded log includes technical details such as the sensor ID, timestamp, and type of error.
+
+3. **Notify Administrator**:  
+   The system notifies the administrator when an error occurs. This notification could be delivered through a visual alert in the system interface or via email.
+
+4. **Review and Resolve Issue**:  
+   The administrator accesses a control panel to review the reported error. The administrator analyzes the sensor’s condition and develops solutions. The resolution might involve manually fixing, restarting, or replacing the sensor.
+
+5. **Resolve Issue**:  
+   The administrator takes necessary actions to resolve the issue. Once the issue is resolved, the system updates the status to "active" and resumes monitoring.
+
+---
+
+### 3.2.2 Maintenance Scheduling and Approval Process
+
+#### Use Case:
+- Predict Maintenance Needs
+- Suggest Schedule
+- Approve Schedule
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/32885db1-68af-408e-b23c-fffdeaf5694a)
+**Brief Description**:  
+This use case diagram illustrates the Intelligent Recycling System's Maintenance Scheduling Process. The system predicts maintenance needs based on sensor performance or usage data, suggests a schedule for maintenance, and seeks administrator approval for the proposed schedule. The administrator can either confirm or modify the schedule.
+
+#### Initial Step by Step Description:
+
+1. **Predict Maintenance Needs**:  
+   The system continuously monitors the operational status of the recycling components (e.g., sensors, conveyor belts, robotic arms). Based on data like performance logs, error rates, and usage duration, the system predicts when maintenance is required.
+
+2. **Suggest Schedule**:  
+   After identifying maintenance needs, the system generates a proposed schedule. The suggested schedule includes details such as date, time, and the components that require maintenance.
+
+3. **Approve Schedule**:  
+   The administrator reviews the suggested schedule. The administrator can:
+   - Confirm the schedule as it is.
+   - Modify the schedule (e.g., change the date or include additional components).
+
+4. **Confirm/Modify Schedule**:  
+   Once approved or modified, the schedule becomes active, and the system sends notifications for the maintenance process.
+
+
+### 3.2.3 Recycling Workflow and System Monitoring
+
+#### Use Case:
+- Deposit Waste
+- Identify Materials
+- Flag Non-Recyclable Items
+- Provide Recycling Tips
+- Monitor System Health
+- Generate Efficiency Report
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/3f3e947d-7217-4200-be92-cd89b162c94b)
+**Brief Description**:  
+This use case diagram represents the Recycling System Workflow. It involves two actors:  
+- **Recycler**: Deposits waste and interacts with the system for recycling tips.  
+- **Supervisor**: Monitors system health and generates efficiency reports. The system performs core tasks such as identifying materials, flagging non-recyclable items, providing recycling tips, and ensuring overall system functionality.
+
+#### Initial Step by Step Description:
+
+1. **Deposit Waste**:  
+   - **Actor**: Recycler  
+   The recycler deposits waste into the recycling system via an input panel or conveyor mechanism.
+
+2. **Identify Material**:  
+   - **System Action**: The system analyzes the deposited waste using IoT sensors, cameras, and machine learning algorithms. Materials are classified into categories (e.g., plastic, metal, paper, or organic).
+
+3. **Flag Non-Recyclable Items**:  
+   - **System Action**: If non-recyclable materials (e.g., hazardous waste) are detected, the system flags them. The flagged items are either separated or an alert is issued for proper disposal.
+
+4. **Provide Recycling Tips**:  
+   - **System Action**: The system provides real-time feedback to the recycler.  
+     - **Example**: "This item is not recyclable. Please dispose of it as hazardous waste."
+
+5. **Monitor System Health**:  
+   - **Actor**: Supervisor  
+   The system continuously checks the performance of its components (e.g., sensors, conveyor belts, and robotic arms). Any anomalies are logged for further review.
+
+6. **Generate Efficiency Report**:  
+   - **Actor**: Supervisor  
+   Based on collected data, the system generates detailed reports highlighting:
+     - Volume of materials processed.
+     - Recycling efficiency.
+     - Error rates and flagged items.
+
+---
+
+### 3.2.4 Comprehensive Recycling System Operations
+
+#### Use Case:
+- Submit Waste
+- Classify Waste
+- Notify Hazardous Material
+- Perform System Maintenance
+- Manage User Data
+- Generate Recycling Report
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/32885db1-68af-408e-b23c-fffdeaf5694a)
+
+
+### 3.2.4 Comprehensive Recycling System Operations
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/01a643a6-806d-4c1a-8ed3-bb1ee87f65b7)
+**Brief Description**:  
+This use case diagram illustrates the core functionalities of the Intelligent Recycling System, involving two main actors:
+
+- **User**: Submits waste for classification and receives feedback on hazardous materials.
+- **Administrator**: Manages system maintenance, user data, and generates recycling reports. The system handles waste classification, notifies users about hazardous materials, and allows administrators to maintain the system and analyze recycling data.
+
+#### Initial Step by Step Description:
+
+1. **Submit Waste**:  
+   - **Actor**: User  
+     The user interacts with the system by submitting waste for classification through a designated input interface.
+
+2. **Classify Waste**:  
+   - **System Action**: The system analyzes the submitted waste using sensors and machine learning algorithms. Waste is categorized into recyclable (e.g., plastic, metal, glass) and non-recyclable materials.
+
+3. **Notify User**:  
+   - **System Action**: The system informs the user about the classification results.  
+     **Example**: "The item you submitted is recyclable as plastic."
+
+4. **Notify Hazardous Material**:  
+   - **System Action**: If the waste contains hazardous materials (e.g., batteries or chemicals), the system alerts the user with proper disposal instructions.  
+     **Example**: "This is hazardous waste. Please dispose of it responsibly at a designated facility."
+
+5. **Perform System Maintenance**:  
+   - **Actor**: Administrator  
+     The administrator ensures the system's hardware and software components are functioning correctly by performing regular maintenance tasks.
+
+6. **Manage User Data**:  
+   - **Actor**: Administrator  
+     The administrator can update or delete user data stored in the system, ensuring compliance with data privacy regulations.
+
+7. **Generate Recycling Report**:  
+   - **Actor**: Administrator  
+     The system compiles and presents recycling statistics, such as:
+       - Total waste processed.
+       - Classification accuracy.
+       - Recycling efficiency metrics.  
+     These reports help the administrator evaluate system performance and identify areas for improvement.
+
+---
+
+### 3.2.5 Integrated Recycling and System Monitoring Workflow
+
+#### Use Case:
+- Deposit Waste
+- Identify Waste
+- Flag Non-Recyclable Items
+- Monitor System Health
+- Generate Efficiency Report
+- Provide Recycling Tips
+
+#### Diagram:
+![image](https://github.com/user-attachments/assets/1108cb3d-9099-4e4b-a344-d897fd96af74)
+
+**Brief Description**:  
+This use case diagram showcases the Recycling System's Functional Workflow, involving three primary actors:
+- **Recycler**: Deposits waste and receives recycling feedback.
+- **Supervisor**: Monitors system health and reviews efficiency reports.
+- **System**: Manages the overall operations, including material identification and providing feedback. The system focuses on waste classification, recycling efficiency analysis, and user guidance for proper recycling.
+
+#### Initial Step by Step Description:
+
+1. **Deposit Waste**:  
+   - **Actor**: Recycler  
+     The recycler interacts with the recycling system to deposit waste into the input slot.
+
+2. **Identify Material**:  
+   - **System Action**: The system uses integrated sensors and AI-based algorithms to identify the material type (e.g., metal, plastic, organic). Proper classification ensures efficient recycling processes.
+
+3. **Flag Non-Recyclable Items**:  
+   - **System Action**: Non-recyclable items are flagged by the system, preventing contamination of recyclable materials.  
+     **Example**: "This item is non-recyclable. Please dispose of it responsibly."
+
+4. **Provide Recycling Tips**:  
+   - **System Action**: The system provides tips and feedback based on the material deposited by the recycler.  
+     **Example**: "You can reduce waste by rinsing recyclable containers before disposal."
+
+5. **Monitor System Health**:  
+   - **Actor**: Supervisor  
+     The system continuously monitors its operational components (e.g., sensors, conveyors). Any anomalies or maintenance needs are logged for supervisor review.
+
+6. **Generate Efficiency Report**:  
+   - **Actor**: Supervisor  
+     The system generates periodic reports on:
+       - Amount of waste processed.
+       - Classification accuracy.
+       - Percentage of flagged non-recyclable items.  
+     These reports help the supervisor evaluate system performance and improve processes.
+
+---
+
+### 3.3 Performance Requirements
+
+#### 3.3.1 Accuracy:
+- The classification system must achieve an accuracy rate of 90% or higher under optimal conditions.
+
+#### 3.3.2 Latency:
+- The system should provide classification results within 2 seconds of waste detection.
+
+#### 3.3.3 Scalability:
+- Must support up to 10,000 IoT devices operating simultaneously in municipal setups.
+- Capable of handling up to 1 TB of daily data from sensors and cameras.
+
+#### 3.3.4 Reliability:
+- Ensure 99.9% uptime for critical deployments in municipal waste management.
+
+#### 3.3.5 Energy Efficiency:
+- IoT devices should consume no more than 5 watts of power during operation to ensure energy-efficient usage across large-scale deployments.
+
+---
+
+### 3.4 Software System Attributes
+
+#### 3.4.1 Portability:
+- The system should run on multiple IoT platforms, including Raspberry Pi and Arduino.
+- The mobile and web applications must be compatible with major operating systems (iOS, Android, Windows, and macOS).
+
+### 3.4.2 Usability:
+- User interfaces should be intuitive, requiring minimal training for household users and administrators.
+- Include accessibility features such as voice assistance and high-contrast modes for visually impaired users.
+
+### 3.4.3 Security:
+- Protect user data using AES-256 encryption.
+- Secure communication between IoT devices and cloud servers with SSL/TLS protocols.
+
+### 3.4.4 Maintainability:
+- The system must support over-the-air (OTA) updates for software patches and feature enhancements.
+- Provide detailed logs for troubleshooting and system diagnostics.
+
+---
+
+### 3.5 Safety Requirements
+
+#### 3.5.1 Hardware Safety:
+- IoT devices, including sensors and cameras, should be housed in tamper-resistant and weatherproof enclosures.
+- Ensure electrical safety standards are met to prevent user injuries or equipment damage.
+
+#### 3.5.2 User Safety:
+- Display warnings for hazardous materials, such as batteries or chemicals, to guide users on proper disposal methods.
+
+#### 3.5.3 Data Safety:
+- Ensure user data privacy through GDPR-compliant practices.
+- Allow users to view and delete their stored data upon request.
+
+#### 3.5.4 Emergency Shutdown:
+- The system must include an emergency shutdown feature to deactivate all IoT devices in case of fire, electrical hazards, or other emergencies, ensuring user safety and preventing equipment damage.
+
+---
+
+### 3.6 Environmental Impact
+
+The Intelligent Recycling System is designed to significantly reduce the environmental footprint associated with waste management by leveraging automation and advanced classification technologies. The system’s impact can be measured in several key areas:
+
+1. **Reduction in Landfill Waste**:
+   - By accurately classifying and separating recyclable materials, the system reduces the volume of waste sent to landfills. This contributes to the preservation of natural ecosystems and minimizes the contamination caused by non-biodegradable materials.
+
+2. **Increased Recycling Rates**:
+   - The system improves the efficiency of recycling processes by minimizing human error in waste classification. Enhanced sorting accuracy ensures that more materials are directed toward appropriate recycling streams, reducing the demand for raw materials and energy-intensive production processes.
+
+3. **Lower Carbon Emissions**:
+   - By reducing the volume of improperly disposed waste, the system helps decrease greenhouse gas emissions from waste incineration and landfill decomposition. Additionally, increased recycling rates lower the carbon footprint associated with the production of new materials.
+
+4. **Support for Circular Economy**:
+   - By enabling efficient waste sorting, the system supports the transition to a circular economy, where materials are reused and recycled rather than discarded. This approach aligns with global sustainability goals and promotes long-term environmental balance.
+
+5. **Educational Impact on Users**:
+   - Through real-time feedback and recycling tips provided via the user interface, the system educates users on proper waste disposal practices. This awareness fosters more responsible waste management behaviors, contributing to broader environmental benefits.
+
+**Summary**:  
+The Intelligent Recycling System not only enhances operational efficiency but also plays a critical role in addressing environmental challenges. By reducing waste misclassification, supporting recycling efforts, and conserving resources, the system provides tangible contributions toward a more sustainable future.
+
+---
+
+### 4. REFERENCES
+
+1. Krizhevsky, A., et al. *ImageNet classification with deep convolutional neural networks*.
+2. Redmon, J., & Farhadi, A. *YOLOv3: An incremental improvement*.
+3. Al Mamun, M., et al. *IoT-based waste management system*.
+
+
+
