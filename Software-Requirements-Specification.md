@@ -147,6 +147,40 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 2. **Municipal Operators**:
    - Performance metrics of all IoT-enabled bins and recycling units.
    - Ability to generate compliance reports for government regulations.
+
+ 3. Administrators:
+- Centralized system management for all connected IoT devices.
+- Alerts and error reporting for quick resolution of system issues.
+
+ 4. Educational Institutions:
+- Ability to tailor recycling scenarios and classifications to align with specific environmental science curriculums or research objectives.
+- Tools to monitor and evaluate the impact of different waste sorting methods during practical lessons.
+- Capability to export recycling data for academic analysis or reports.
+- A plug-and-play system that can be easily deployed in classrooms or labs without technical expertise.
+
+ 5. Event Organizers:
+- A lightweight and easily transportable system that can be installed and removed quickly at event venues.
+- Ability to manage large amounts of waste generated during events with real-time sorting and notifications for bin replacements.
+- Summary reports showing the amount of waste sorted, recycled, and overall environmental impact for post-event reviews.
+- A simple interface for temporary staff to monitor and manage the system without extensive training.
+
+---
+
+## 2.3 Assumptions and Dependencies
+
+### 1. System Assumptions:
+- Reliable internet connectivity is available for real-time data transmission between IoT devices and cloud storage.
+- All deployed sensors and cameras are maintained and calibrated periodically.
+- End-users have access to a smartphone or web-enabled device for using the **ReSort** interface.
+- Machine learning models used for waste classification assume a diverse and representative dataset is available for training and testing. The accuracy of classifications depends on the quality of these datasets.
+
+### 2. External Dependencies:
+- **Cloud Storage**: The system relies on third-party cloud platforms for data storage and processing.
+- **Power Supply**: Continuous power supply is necessary for IoT devices to function effectively.
+
+
+
+
 ## 3. REQUIREMENTS SPECIFICATION
 
 ### 3.1 External Interface Requirements
@@ -174,49 +208,6 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 - Detect Sensor Malfunction.
 - Log Error.
 - Review and Resolve Issue.
-
-**Diagram**: *(Placeholder for diagram to be added later.)*
-
----
-
-## 2.3 Assumptions and Dependencies
-
-### 1. System Assumptions:
-- Reliable internet connectivity is available for real-time data transmission between IoT devices and cloud storage.
-- All deployed sensors and cameras are maintained and calibrated periodically.
-- End-users have access to a smartphone or web-enabled device for using the **ReSort** interface.
-- Machine learning models used for waste classification assume a diverse and representative dataset is available for training and testing. The accuracy of classifications depends on the quality of these datasets.
-
-### 2. External Dependencies:
-- **Cloud Storage**: The system relies on third-party cloud platforms for data storage and processing.
-- **Power Supply**: Continuous power supply is necessary for IoT devices to function effectively.
-
----
-
-### 2.2 User Characteristics (Continued)
-
-#### 3. Administrators:
-- Centralized system management for all connected IoT devices.
-- Alerts and error reporting for quick resolution of system issues.
-
-#### 4. Educational Institutions:
-- Ability to tailor recycling scenarios and classifications to align with specific environmental science curriculums or research objectives.
-- Tools to monitor and evaluate the impact of different waste sorting methods during practical lessons.
-- Capability to export recycling data for academic analysis or reports.
-- A plug-and-play system that can be easily deployed in classrooms or labs without technical expertise.
-
-#### 5. Event Organizers:
-- A lightweight and easily transportable system that can be installed and removed quickly at event venues.
-- Ability to manage large amounts of waste generated during events with real-time sorting and notifications for bin replacements.
-- Summary reports showing the amount of waste sorted, recycled, and overall environmental impact for post-event reviews.
-- A simple interface for temporary staff to monitor and manage the system without extensive training.
-
----
-
-### User Needs and Preferences (Additional Notes):
-- **Government Policies**: Compliance with local waste management regulations will affect system deployment and functionality.
-
-### 3.2.1 Sensor Malfunction Detection and Resolution
 
 #### Diagram:
 ![image](https://github.com/user-attachments/assets/95fd1bf2-a84e-43dd-bd4b-8a3396d739d7)
