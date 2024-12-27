@@ -195,4 +195,5 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 6. **Data Storage:** The results are saved in the system database for future analytics.
 
 ### 2.3 Class Diagram
+![classDiagram-ReSort](https://github.com/user-attachments/assets/97753f57-c0dc-429a-b07e-2703e862c9ab)
 
