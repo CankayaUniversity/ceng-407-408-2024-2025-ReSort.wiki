@@ -264,6 +264,5 @@ The System Analytics Design module aggregates and analyzes user and system data.
 ### 3.3.1 Activity Diagram 1
 ![5](https://github.com/user-attachments/assets/edd107d7-9725-4522-aa01-002f2f1e5e6b)
 
-###3.3.2 Activity Diagrams 2
+### 3.3.2 Activity Diagrams 2
 ![6](https://github.com/user-attachments/assets/30933f5d-97a5-4999-9554-1385a66411ec)
-
