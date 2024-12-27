@@ -194,5 +194,5 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 5. **Feedback Display:** The classification results are shown on the user interface.
 6. **Data Storage:** The results are saved in the system database for future analytics.
 
-## 2.3 Class Diagram
+### 2.3 Class Diagram
 
