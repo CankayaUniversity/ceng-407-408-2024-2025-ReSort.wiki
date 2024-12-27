@@ -1,55 +1,58 @@
 # 1. INTRODUCTION
 
 ## 1.1 Purpose
-The purpose of this Software Design Document is to provide a detailed framework for the development and implementation of the ReSort Intelligent Recycling System. This system aims to address inefficiencies in waste management by automating the identification of recyclable materials using IoT sensors and advanced machine learning algorithms.
+The purpose of this Software Design Document is to provide a detailed framework for the development and implementation of the ReSort Intelligent Recycling System. This system aims to address inefficiencies in waste management by automating the sorting of recyclable materials using IoT sensors and advanced machine learning algorithms.
 
 The system aims to achieve long-term goals, such as continuous performance improvement through iterative data analysis and machine learning. Additionally, it focuses on reducing carbon emissions and preserving natural resources by improving recycling rates. The scalable infrastructure allows the system to adapt to various waste management units, from small households to large municipalities.
 
-The primary audience of this document includes developers, stakeholders, and technical experts involved in the creation and deployment of the ReSort. The system is designed to serve the needs of individual households, municipalities, and industrial users by providing:
-- **Accurate Waste Classification:** Sorting waste into predefined categories such as metal, plastic, organic, and glass with over 95% accuracy.
+The primary audience of this document includes developers, stakeholders, and technical experts involved in the creation and deployment of ReSort. The system is designed to serve the needs of individual households, municipalities, and industrial users by providing:
+- **Accurate Waste Classification:** Sorting waste into predefined categories such as metal, plastic, organic, and glass with over 90% accuracy.
 - **Real-Time Feedback:** Delivering instant results to users about their waste management practices.
 - **Environmental Impact Analytics:** Tracking and reporting the environmental benefits of recycling, such as reduced carbon emissions and resource conservation.
 
-ReSort’s ultimate goal is to revolutionize waste management by reducing human error, increasing recycling rates, and providing a scalable, efficient, and user-friendly system for diverse operational environments.
+ReSort's ultimate goal is to revolutionize waste management by reducing human error, increasing recycling rates, and providing a scalable, efficient, and user-friendly system for diverse operational environments.
 
 ---
 
 ## 1.2 Scope
 The ReSort system benefits various user groups, including households, municipalities, and industrial facilities. Additionally, it serves as an educational tool for schools and universities, enabling students to gain hands-on experience with sustainable waste management practices. The system also supports interactive experiences to promote recycling habits.
 
-This document contains a complete description of the design of the ReSort Intelligent Recycling System. It presents the integration of sensors, machine learning algorithms, and user-friendly interfaces to automate waste sorting. ReSort is optimized for individual households, municipalities, and industrial recycling facilities.
+This document contains a complete description of the design of the ReSort Intelligent Recycling System. The system integrates IoT sensors, machine learning algorithms, and user-friendly interfaces to automate waste sorting. ReSort is optimized for individual households, municipalities, and industrial recycling facilities.
 
 **Key Components:**
-- ...
-### 1.3 Glossary
+- IoT sensors and machine learning for accurate waste classification.
+- Real-time feedback for user interaction.
+- Analytics to track environmental impact.
+### Key Components
 
-| **Term**              | **Definition**                                                                                  |
-|-----------------------|--------------------------------------------------------------------------------------------------|
-| **IoT (Internet of Things)**  | Devices connected via the internet to collect and share data.                                   |
-| **CNN (Convolutional Neural Network)** | A machine learning algorithm used for image-based classification.                        |
-| **YOLO (You Only Look Once)** | Real-time object detection and classification algorithm.                                      |
-| **User Interface (UI)**       | The interface (mobile or web) through which users interact with the system.                   |
-| **Raspberry Pi**       | A small, cost-effective computer platform used for IoT devices.                                  |
-| **SDD (Software Design Document)** | A document describing the technical design details of the software.                      |
-
----
-
-## System Components and Development Environment
-
-1. **IoT Sensors and Cameras**
+1. **IoT Sensors and Cameras**:
    - Detect the weight, color, and material properties of waste.
    - Use high-resolution cameras for image-based analysis.
 
-2. **Machine Learning Modules**
+2. **Machine Learning Modules**:
    - Utilize YOLO and CNN algorithms to categorize waste.
    - Aim for a classification accuracy rate of 90% or higher.
 
-3. **User Interfaces**
+3. **User Interfaces**:
    - Provide real-time feedback via mobile and web dashboards.
    - Offer recommendations to improve users' recycling habits.
 
-**Development Environment:**  
+**Development Environment**:  
 The system will be developed using Python and TensorFlow for machine learning components, with Raspberry Pi as the preferred IoT platform. The design is modular to ensure scalability and ease of maintenance.
+
+---
+
+### 1.3 Glossary
+
+| **Term**                  | **Definition**                                                                                  |
+|---------------------------|--------------------------------------------------------------------------------------------------|
+| **IoT (Internet of Things)** | Devices connected via the internet to collect and share data.                                   |
+| **CNN (Convolutional Neural Network)** | A machine learning algorithm used for image-based classification.                        |
+| **YOLO (You Only Look Once)**         | Real-time object detection and classification algorithm.                                 |
+| **User Interface (UI)**              | The interface (mobile or web) through which users interact with the system.              |
+| **Raspberry Pi**                     | A small, cost-effective computer platform used for IoT devices.                          |
+| **SDD (Software Design Document)**   | A document describing the technical design details of the software.                      |
+
 ### 1.4 Overview of Document
 
 This document provides a comprehensive design outline for the ReSort system, organized into the following sections:
@@ -73,8 +76,6 @@ Our primary motivation stems from the increasing need for efficient recycling so
 
 Our team has utilized Raspberry Pi for IoT integration, which provides a cost-effective yet powerful platform for implementing our system. Additionally, we have employed TensorFlow and Python to develop the machine learning models that drive ReSort’s classification engine. To further refine our skills and ensure the success of the project, we have studied various resources and sought guidance from professionals in the field of IoT and machine learning.
 
----
-
 ## 2. ARCHITECTURE DESIGN
 
 ### 2.1 System Design Approach
@@ -82,12 +83,12 @@ Our team has utilized Raspberry Pi for IoT integration, which provides a cost-ef
 The development of the ReSort project follows the Agile Scrum Methodology, ensuring flexibility and iterative progress throughout the project lifecycle. Scrum divides the work into sprints, each lasting two weeks, to deliver manageable increments of the system. This approach is particularly suited to ReSort due to its need for continuous feedback and adaptation to new challenges in waste management technology.
 
 **Scrum Implementation in ReSort:**
-- **Product Owner:** Represents stakeholders and ensures that the system aligns with user requirements.
-- **Scrum Master:** Facilitates the development process by removing obstacles and ensuring adherence to the Scrum framework.
-- **Development Team:** Consists of engineers specializing in IoT, machine learning, and UI/UX design.
+1. **Product Owner:** Represents stakeholders and ensures that the system aligns with user requirements.
+2. **Scrum Master:** Facilitates the development process by removing obstacles and ensuring adherence to the Scrum framework.
+3. **Development Team:** Consists of engineers specializing in IoT, machine learning, and UI/UX design.
 
 **Sprint Workflow:**
-1. **Product Backlog:** All tasks and system requirements are listed here.
+1. **Project Backlog:** All tasks and system requirements are listed here.
 2. **To Do Phase:** Tasks selected for the sprint, prioritized based on importance.
 3. **In Progress Phase:** Tasks actively under development.
 4. **In Review Phase:** Tasks undergoing peer or stakeholder review.
@@ -95,3 +96,100 @@ The development of the ReSort project follows the Agile Scrum Methodology, ensur
 6. **Done Phase:** Completed tasks that have been successfully implemented and tested.
 
 This workflow ensures a clear division of tasks and efficient project management, making the system adaptable to evolving needs.
+
+### 2.2 Architecture Design of ReSort
+
+#### 2.2.1 User Management
+
+- **Summary:**  
+  The ReSort system allows users to register, log in, and manage their accounts. Administrative users can approve or delete user accounts and assign roles for system access.
+
+- **Actors:**  
+  User, Administrator
+
+- **Preconditions:**  
+  User must have access to the system.
+
+- **Basic Sequence:**
+  1. The user registers with their name, email, and password.
+  2. The user logs into the system using their credentials.
+  3. Users can update their account information via the user settings menu.
+  4. Administrators can delete or approve accounts through the admin dashboard.
+  5. Users can log out of the system at any time.
+
+- **Exception:**  
+  Database connection may fail.
+
+- **Postconditions:**  
+  User account data is stored or updated in the system database.
+
+- **Priority:**  
+  Medium
+
+---
+
+#### 2.2.2 Options Menu
+
+- **Summary:**  
+  The options menu allows users to access system settings, such as adjusting notification preferences, reviewing system instructions, or logging out.
+
+- **Actors:**  
+  User
+
+- **Preconditions:**  
+  The user must be logged into the system.
+
+- **Basic Sequence:**
+  1. Users access the options menu from the dashboard.
+  2. Users can enable or disable system notifications.
+  3. Users can view system usage instructions.
+  4. Users can log out of the system.
+
+- **Exception:**  
+  No exceptions are expected for this functionality.
+
+- **Postconditions:**  
+  Changes made by the user are saved in the system.
+
+#### 2.2.3 Waste Sorting Mode
+
+The waste sorting process involves collecting data from IoT sensors, analyzing it using machine learning algorithms, and presenting real-time results on the user interface. Any errors or sensor failures are detected promptly, and classification results are delivered within 2 seconds.
+
+- **Summary:**  
+  This mode allows users to sort waste materials into categories such as plastic, metal, and organic. The system utilizes sensors and machine learning models to identify and classify the waste.
+
+- **Actors:**  
+  User, Administrator
+
+- **Preconditions:**  
+  Sensors and machine learning modules must be operational.
+
+- **Basic Sequence:**
+  1. Users place waste into the designated input area.
+  2. IoT sensors collect data such as weight and material properties.
+  3. Cameras capture images of the waste.
+  4. The machine learning module processes the data and classifies the waste.
+  5. The results are displayed to the user in real time.
+  6. Administrators can monitor sorting performance through the admin dashboard.
+
+- **Exception:**  
+  Sensor malfunction or system downtime.
+
+- **Postconditions:**  
+  Classification data is saved and displayed to the user.
+
+- **Priority:**  
+  High
+
+---
+
+#### 2.2.4 Activity Diagram
+
+The following activity diagram illustrates the waste sorting workflow in the ReSort system:
+
+1. **User Places Waste:** The user places waste material into the system.
+2. **Sensor Data Collection:** IoT sensors measure weight and detect material properties.
+3. **Image Processing:** Cameras capture images, and the machine learning model analyzes them.
+4. **Waste Classification:** The system classifies the waste into predefined categories.
+
+
