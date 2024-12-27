@@ -197,3 +197,6 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 ### 2.3 Class Diagram
 ![classDiagram-ReSort](https://github.com/user-attachments/assets/97753f57-c0dc-429a-b07e-2703e862c9ab)
 
+### 2.4 Data Flow Diagrams
+#### 2.4.1 Level 0
+
