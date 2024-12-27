@@ -191,5 +191,8 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 2. **Sensor Data Collection:** IoT sensors measure weight and detect material properties.
 3. **Image Processing:** Cameras capture images, and the machine learning model analyzes them.
 4. **Waste Classification:** The system classifies the waste into predefined categories.
+5. **Feedback Display: The classification results are shown on the user interface.
+6. **Data Storage: The results are saved in the system database for future analytics.
+
 
 
