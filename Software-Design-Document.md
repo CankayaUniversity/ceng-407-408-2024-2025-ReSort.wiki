@@ -269,6 +269,7 @@ The System Analytics Design module aggregates and analyzes user and system data.
 
 ### 3.4 User Interface
 ![ui1-ReSort](https://github.com/user-attachments/assets/1ebd6654-0eff-4458-9aa0-425077340016)
+
 ![ui2-ReSort](https://github.com/user-attachments/assets/b7f78223-fb18-4db8-82f7-e2fcfb1bd578)
 ---
 
