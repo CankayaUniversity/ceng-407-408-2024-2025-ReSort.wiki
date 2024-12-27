@@ -266,3 +266,22 @@ The System Analytics Design module aggregates and analyzes user and system data.
 
 #### 3.3.2 Activity Diagrams 2
 ![6](https://github.com/user-attachments/assets/30933f5d-97a5-4999-9554-1385a66411ec)
+
+### 3.4 User Interface
+![ui1-ReSort](https://github.com/user-attachments/assets/1ebd6654-0eff-4458-9aa0-425077340016)
+![ui2-ReSort](https://github.com/user-attachments/assets/b7f78223-fb18-4db8-82f7-e2fcfb1bd578)
+---
+
+## 4. Environment
+
+### 4.1 Modelling Environment
+
+The ReSort system incorporates advanced modelling environments to simulate real-world waste sorting processes. These environments are designed to provide users with an intuitive and interactive experience, combining visual representations and real-time system feedback.
+
+In the **Sorting Environment**, users interact with the system by placing waste materials into the input area. This environment includes 3D models of recyclable materials such as plastics, metals, and organic waste, as well as virtual representations of the IoT sensors and sorting mechanisms. The inventory panel displays all detected waste items, categorized by their type, weight, and other physical properties. For example, when a user places a plastic bottle into the system, it is analyzed and classified by the machine learning algorithms, and the results are shown on the feedback panel. This immediate feedback allows users to understand how their waste is being processed, promoting better recycling habits.
+
+Additionally, the **Visualization Environment** provides detailed analytics to users, enabling them to track their recycling performance over time. This environment includes visualizations such as graphs, charts, and tables, which present metrics like total waste sorted, classification accuracy, and environmental impact. For instance, users can view how much waste they have recycled in a week and how their efforts have reduced their carbon footprint. These insights are designed to motivate users by showing the tangible benefits of their recycling activities.
+
+The system also supports advanced simulations to handle mixed waste scenarios. These simulations test the system's capability to sort and classify complex waste combinations, ensuring robust performance under diverse conditions. By accurately simulating these scenarios, the ReSort system provides users with a realistic and educational experience, fostering greater understanding and engagement with the recycling process.
+
+The modelling environment in ReSort is developed using modern 3D design tools such as Blender, which allows the creation of realistic models that integrate seamlessly with the system. This approach ensures that both the visual and functional aspects of the system are highly immersive and effective, making the recycling process more accessible and appealing to users of all backgrounds.
