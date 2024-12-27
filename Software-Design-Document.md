@@ -203,3 +203,6 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 
 #### 2.4.2 Level 1
 ![Picture2](https://github.com/user-attachments/assets/20054f5b-9833-49a3-a313-28f7847ab2dd)
+
+#### 2.4.3 Level 2
+![Picture3](https://github.com/user-attachments/assets/fb6f60ad-57c5-4d67-bb05-d66d10b10279)
