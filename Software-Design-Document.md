@@ -248,10 +248,10 @@ The Sensor and Machine Learning Design module integrates IoT sensors and machine
 The System Analytics Design module aggregates and analyzes user and system data. It securely stores recycling performance metrics and classification results, providing users with comprehensive reports. This module also identifies recycling trends, offering users actionable insights to enhance their waste management practices and contribute to sustainability goals.
 
 ### 3.2 User Scenarios
-##### 3.2.1.1 Waste Sorting Process
+#### 3.2.1.1 Waste Sorting Process
 ![1](https://github.com/user-attachments/assets/0a4d72cf-25fe-44ad-b814-b3031d32b4d8)
 
-##### 3.2.1.2 Waste Classification Process
+#### 3.2.1.2 Waste Classification Process
 ![2](https://github.com/user-attachments/assets/2cbf33f9-878a-4a72-94e2-785abfaf188e)
 
 #### 3.2.2 Feedback and Logging Process
