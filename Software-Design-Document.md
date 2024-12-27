@@ -206,3 +206,53 @@ The following activity diagram illustrates the waste sorting workflow in the ReS
 
 #### 2.4.3 Level 2
 ![Picture3](https://github.com/user-attachments/assets/fb6f60ad-57c5-4d67-bb05-d66d10b10279)
+
+## 3. Use Case Realizations
+
+### 3.1 Brief Description of the ReSort System
+
+The components of the ReSort project can be categorized into five main modules, as shown in the block diagram. Each module serves a specific purpose in facilitating the waste sorting and recycling process. These modules include the User Interface (UI) Design, Waste Environment Design, Data and Feedback Design, Sensor and Machine Learning Integration, and System Analytics Design.
+
+The **UI Design** is responsible for enabling user interaction with the system. It consists of various panels such as the main menu, options menu, progress panel, and feedback panel. The main menu serves as the entry point for users, allowing them to register, log in, and access key features of the system. The options menu provides access to system settings, notifications, and the logout option. Users can view their recycling progress and feedback in real-time via the progress and feedback panels.
+
+The **Waste Environment Design** manages the physical and virtual spaces where users interact with the system. This includes the waste input area where users place their recyclable materials, the sorting mechanism where IoT sensors and machine learning models process the materials, and the processed waste output area where sorted results are displayed.
+
+The **Data and Feedback Design** ensures that users receive actionable insights. Real-time feedback is provided immediately after waste is classified, helping users understand their recycling efforts. Additionally, the system offers performance analytics and environmental impact reports, detailing the amount of waste recycled and the ecological benefits achieved.
+
+The **Sensor and Machine Learning Design** integrates various hardware and software components to automate waste sorting. IoT sensors measure the physical attributes of waste, such as weight, material type, and metal content. Machine learning models like YOLO and CNN process the captured data to classify the waste into predefined categories accurately.
+
+Finally, the **System Analytics Design** is responsible for aggregating and analyzing all system data. This module securely stores user performance metrics and waste classification data, generating detailed reports for users. It also provides insights into recycling trends, enabling users to improve their practices and contribute to sustainability goals.
+
+#### 3.1.1 GUI Design
+
+The GUI Design module is the central point of interaction between the user and the ReSort system. It incorporates several sub-systems, including the main menu, options menu, progress panel, feedback panel, and waste analysis panel. The main menu allows users to register, log in, and navigate through the system, while the options menu provides access to notification settings, system instructions, and the logout feature. The progress panel displays user recycling statistics, and the feedback panel offers real-time insights into waste classification and recommendations for improvement.
+
+#### 3.1.2 Waste Environment Design
+
+The Waste Environment Design module is dedicated to managing the spaces where waste sorting occurs. Users interact with this environment by placing their waste in the input area, where IoT sensors and cameras analyze the materials. The sorting mechanism processes the waste based on the collected data, and the processed waste is displayed in the output area for validation.
+
+Users interact with the system by placing waste in the designated input area, where sensors collect data on weight, material, and type. The system processes the data, categorizes the waste, and alerts users with visual and audio feedback if incorrect placement occurs.
+
+#### 3.1.3 Data and Feedback Design
+
+The Data and Feedback Design module focuses on delivering valuable insights to users. The system provides real-time classification feedback, helping users identify and sort waste more effectively. Additionally, it tracks recycling performance metrics and generates environmental impact reports that highlight the ecological benefits of users' efforts, such as reduced carbon emissions and improved recycling rates.
+
+Users can view recycling data and environmental impact metrics through mobile applications and web dashboards. Feedback reports are automatically generated weekly and monthly, providing insights into recycling habits and areas for improvement.
+
+#### 3.1.4 Sensor and Machine Learning Design
+
+The Sensor and Machine Learning Design module integrates IoT sensors and machine learning models to automate waste sorting. IoT sensors detect physical properties such as weight, material composition, and metal presence. The system uses YOLO for real-time object detection and CNN for advanced image-based classification, ensuring high accuracy in waste categorization.
+
+#### 3.1.5 System Analytics Design
+
+The System Analytics Design module aggregates and analyzes user and system data. It securely stores recycling performance metrics and classification results, providing users with comprehensive reports. This module also identifies recycling trends, offering users actionable insights to enhance their waste management practices and contribute to sustainability goals.
+
+### 3.2 User Scenarios
+
+#### 3.2.1.1 Waste Sorting Process
+
+#### 3.2.1.2 Waste Classification Process
+
+#### 3.2.2 Feedback and Logging Process
+
+#### 3.2.3 Feedback and Analytics
