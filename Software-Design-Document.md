@@ -1,64 +1,97 @@
-# Software Design Document
+# 1. INTRODUCTION
 
-## ReSort: Intelligent Waste Sorting and Recycling System Using IoT and Machine Learning
+## 1.1 Purpose
+The purpose of this Software Design Document is to provide a detailed framework for the development and implementation of the ReSort Intelligent Recycling System. This system aims to address inefficiencies in waste management by automating the identification of recyclable materials using IoT sensors and advanced machine learning algorithms.
 
----
+The system aims to achieve long-term goals, such as continuous performance improvement through iterative data analysis and machine learning. Additionally, it focuses on reducing carbon emissions and preserving natural resources by improving recycling rates. The scalable infrastructure allows the system to adapt to various waste management units, from small households to large municipalities.
 
-### Team Members:
-- **Fırat Can AĞA** - 202011080  
-- **Ahmet Eren BOSTAN** - 202011018  
-- **Ömer ELMAS** - 202011209  
-- **Emre Can ERKUL** - 202011007  
-- **Fatih Cumhur ÖĞÜTÇÜ** - 202011004  
+The primary audience of this document includes developers, stakeholders, and technical experts involved in the creation and deployment of the ReSort. The system is designed to serve the needs of individual households, municipalities, and industrial users by providing:
+- **Accurate Waste Classification:** Sorting waste into predefined categories such as metal, plastic, organic, and glass with over 95% accuracy.
+- **Real-Time Feedback:** Delivering instant results to users about their waste management practices.
+- **Environmental Impact Analytics:** Tracking and reporting the environmental benefits of recycling, such as reduced carbon emissions and resource conservation.
 
----
-
-**Date:** 21/12/2024
+ReSort’s ultimate goal is to revolutionize waste management by reducing human error, increasing recycling rates, and providing a scalable, efficient, and user-friendly system for diverse operational environments.
 
 ---
 
-# Table of Contents
+## 1.2 Scope
+The ReSort system benefits various user groups, including households, municipalities, and industrial facilities. Additionally, it serves as an educational tool for schools and universities, enabling students to gain hands-on experience with sustainable waste management practices. The system also supports interactive experiences to promote recycling habits.
 
-1. **INTRODUCTION**
-   - 1.1 Purpose  
-   - 1.2 Scope  
-   - 1.3 Glossary  
-   - 1.4 Overview of Document  
-   - 1.5 Motivation  
+This document contains a complete description of the design of the ReSort Intelligent Recycling System. It presents the integration of sensors, machine learning algorithms, and user-friendly interfaces to automate waste sorting. ReSort is optimized for individual households, municipalities, and industrial recycling facilities.
 
-2. **ARCHITECTURE DESIGN**
-   - 2.1 System Design Approach  
-   - 2.2 Architecture Design of ReSort  
-     - 2.2.1 User Management  
-     - 2.2.2 Options Menu  
-     - 2.2.3 Waste Sorting Mode  
-     - 2.2.4 Activity Diagram  
+**Key Components:**
+- ...
+### 1.3 Glossary
 
-3. **USE CASE REALIZATIONS**
-   - 3.1 Brief Description of the ReSort System  
-     - 3.1.1 GUI Design  
-     - 3.1.2 Waste Environment Design  
-     - 3.1.3 Data and Feedback Design  
-     - 3.1.4 Sensor and Machine Learning Design  
-     - 3.1.5 System Analytics Design  
-
-4. **ENVIRONMENT**
-   - 4.1 Modelling Environment  
-
-5. **REFERENCES**
+| **Term**              | **Definition**                                                                                  |
+|-----------------------|--------------------------------------------------------------------------------------------------|
+| **IoT (Internet of Things)**  | Devices connected via the internet to collect and share data.                                   |
+| **CNN (Convolutional Neural Network)** | A machine learning algorithm used for image-based classification.                        |
+| **YOLO (You Only Look Once)** | Real-time object detection and classification algorithm.                                      |
+| **User Interface (UI)**       | The interface (mobile or web) through which users interact with the system.                   |
+| **Raspberry Pi**       | A small, cost-effective computer platform used for IoT devices.                                  |
+| **SDD (Software Design Document)** | A document describing the technical design details of the software.                      |
 
 ---
 
-# List of Figures
+## System Components and Development Environment
 
-- **Figure 1:** Class Diagram  
-- **Figure 2:** Level 0 Data Flow Diagram  
-- **Figure 3:** Level 1 Data Flow Diagram  
-- **Figure 4:** Level 2 Data Flow Diagram  
-- **Figure 5:** Level 2 Data Flow Diagram  
-- **Figure 6:** Waste Sorting Process  
-- **Figure 7:** Waste Classification Process  
-- **Figure 8:** Feedback and Logging Process  
-- **Figure 9:** Feedback and Analytics  
-- **Figure 10:** Activity Diagram 1  
-- **Figure 11:** Activity Diagram 2  
+1. **IoT Sensors and Cameras**
+   - Detect the weight, color, and material properties of waste.
+   - Use high-resolution cameras for image-based analysis.
+
+2. **Machine Learning Modules**
+   - Utilize YOLO and CNN algorithms to categorize waste.
+   - Aim for a classification accuracy rate of 90% or higher.
+
+3. **User Interfaces**
+   - Provide real-time feedback via mobile and web dashboards.
+   - Offer recommendations to improve users' recycling habits.
+
+**Development Environment:**  
+The system will be developed using Python and TensorFlow for machine learning components, with Raspberry Pi as the preferred IoT platform. The design is modular to ensure scalability and ease of maintenance.
+### 1.4 Overview of Document
+
+This document provides a comprehensive design outline for the ReSort system, organized into the following sections:
+
+- **Section 1: Introduction** - Describes the purpose, scope, and glossary of terms for this document.
+- **Section 2: Architecture Design** - Explains the system's components, including class diagrams and data flow.
+- **Section 3: Use Case Realizations** - Details user scenarios and activity diagrams that describe system interactions.
+- **Section 4: Environment** - Specifies the development and deployment environments.
+- **Section 5: References** - Lists all the resources and documents used in creating this system.
+
+---
+
+### 1.5 Motivation
+
+We are a group of senior computer engineering students passionate about using innovative technologies to address environmental challenges. Through this project, we aim to contribute to sustainable waste management practices by leveraging modern technologies such as IoT and machine learning.
+
+Our primary motivation stems from the increasing need for efficient recycling solutions in both urban and industrial settings. By automating waste sorting processes, ReSort aims to:
+- **Reduce Environmental Impact:** Mitigate waste mismanagement and improve recycling rates, ultimately decreasing landfill overflow and resource depletion.
+- **Enhance Operational Efficiency:** Minimize human error in waste classification, reduce costs, and optimize recycling workflows.
+- **Promote Technological Advancement:** Integrate cutting-edge technologies such as Raspberry Pi, IoT-enabled sensors, and AI-driven classification algorithms to set a new standard for waste management systems.
+
+Our team has utilized Raspberry Pi for IoT integration, which provides a cost-effective yet powerful platform for implementing our system. Additionally, we have employed TensorFlow and Python to develop the machine learning models that drive ReSort’s classification engine. To further refine our skills and ensure the success of the project, we have studied various resources and sought guidance from professionals in the field of IoT and machine learning.
+
+---
+
+## 2. ARCHITECTURE DESIGN
+
+### 2.1 System Design Approach
+
+The development of the ReSort project follows the Agile Scrum Methodology, ensuring flexibility and iterative progress throughout the project lifecycle. Scrum divides the work into sprints, each lasting two weeks, to deliver manageable increments of the system. This approach is particularly suited to ReSort due to its need for continuous feedback and adaptation to new challenges in waste management technology.
+
+**Scrum Implementation in ReSort:**
+- **Product Owner:** Represents stakeholders and ensures that the system aligns with user requirements.
+- **Scrum Master:** Facilitates the development process by removing obstacles and ensuring adherence to the Scrum framework.
+- **Development Team:** Consists of engineers specializing in IoT, machine learning, and UI/UX design.
+
+**Sprint Workflow:**
+1. **Product Backlog:** All tasks and system requirements are listed here.
+2. **To Do Phase:** Tasks selected for the sprint, prioritized based on importance.
+3. **In Progress Phase:** Tasks actively under development.
+4. **In Review Phase:** Tasks undergoing peer or stakeholder review.
+5. **To Deploy Phase:** Tasks ready for integration into the main system.
+6. **Done Phase:** Completed tasks that have been successfully implemented and tested.
+
+This workflow ensures a clear division of tasks and efficient project management, making the system adaptable to evolving needs.
