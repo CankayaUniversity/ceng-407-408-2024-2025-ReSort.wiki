@@ -30,7 +30,7 @@ Our mission is to revolutionize recycling by increasing efficiency, reducing hum
 - **IoT Integration**: Sensors detect weight, material type, and other properties of waste.
 - **Machine Learning Models**: Utilizes YOLO and CNN algorithms for high-accuracy waste classification.
 - **User-Friendly Interfaces**:
-  - Real-time feedback via mobile and web dashboards.
+  - Real-time feedback via dashboards.
   - Recommendations for improving recycling habits.
 - **Environmental Analytics**: Tracks metrics like carbon emission reduction and resource conservation.
 - **Agile Development**: Built using the Agile Scrum methodology for iterative improvements.
