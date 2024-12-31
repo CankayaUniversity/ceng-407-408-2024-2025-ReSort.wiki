@@ -68,7 +68,7 @@ ReSort comprises five main modules:
 - **Programming Languages**: Python, TensorFlow
 - **Hardware**: Raspberry Pi, IoT sensors, cameras
 - **Machine Learning Models**: YOLO, CNN
-- **3D Modeling: Shapr3D
+- **3D Modeling**: Shapr3D
 
 ---
 
