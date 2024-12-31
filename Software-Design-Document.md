@@ -1,3 +1,7 @@
+[ReSort-SDD.docx](https://github.com/user-attachments/files/18281921/ReSort-SDD.docx)
+
+---
+
 # 1. INTRODUCTION
 
 ## 1.1 Purpose
