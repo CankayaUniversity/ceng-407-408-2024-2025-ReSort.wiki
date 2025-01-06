@@ -1,1 +1,3 @@
-ReSort @ 2025
+<center>  
+  © 2025 ReSort. 
+</center>
