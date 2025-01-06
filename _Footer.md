@@ -1,3 +1,3 @@
-<center>  
+<div align="center">  
   © 2025 ReSort. 
-</center>
+</div>
