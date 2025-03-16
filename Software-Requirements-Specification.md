@@ -88,13 +88,6 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
    - Regular feedback will be gathered from pilot users, including households and municipal operators, during sprint reviews.
    - Insights from testing will inform refinements to the system's UI, classification algorithms, and data reporting tools.
 
-6. **Continuous Integration and Deployment (CI/CD)**:
-   - Automated pipelines will be established to ensure rapid integration of new code and features.
-   - Regular deployment to staging environments will allow early detection of bugs or performance bottlenecks.
-
-7. **Energy Optimization Analytics**:
-   - The system provides analytics on energy consumption patterns of IoT devices.
-   - Administrators can use these insights to optimize device usage and reduce overall energy costs.
 
 ---
 
