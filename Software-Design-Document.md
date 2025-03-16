@@ -12,7 +12,7 @@ The purpose of this Software Design Document is to provide a detailed framework 
 The system aims to achieve long-term goals, such as continuous performance improvement through iterative data analysis and machine learning. Additionally, it focuses on reducing carbon emissions and preserving natural resources by improving recycling rates. The scalable infrastructure allows the system to adapt to various waste management units, from small households to large municipalities.
 
 The primary audience of this document includes developers, stakeholders, and technical experts involved in the creation and deployment of ReSort. The system is designed to serve the needs of individual households, municipalities, and industrial users by providing:
-- **Accurate Waste Classification:** Sorting waste into predefined categories such as metal, plastic, organic, and glass with over 90% accuracy.
+- **Accurate Waste Classification:** Sorting waste into predefined categories such as metal, plastic, organic, and glass with more than 70% accuracy.
 - **Real-Time Feedback:** Delivering instant results to users about their waste management practices.
 - **Environmental Impact Analytics:** Tracking and reporting the environmental benefits of recycling, such as reduced carbon emissions and resource conservation.
 
@@ -37,7 +37,7 @@ This document contains a complete description of the design of the ReSort Intell
 
 2. **Machine Learning Modules**:
    - Utilize YOLO algorithm to categorize waste.
-   - Aim for a classification accuracy rate of 90% or higher.
+   - Aim for a classification accuracy rate of 70% or higher.
 
 3. **User Interfaces**:
    - Provide real-time feedback via web dashboards.
