@@ -161,7 +161,7 @@ This workflow ensures a clear division of tasks and efficient project management
 The waste sorting process involves collecting data from IoT sensors, analyzing it using machine learning algorithms, and presenting real-time results on the user interface. Any errors or sensor failures are detected promptly, and classification results are delivered within 2 seconds.
 
 - **Summary:**  
-  This mode allows users to sort waste materials into categories such as plastic, metal, and organic. The system utilizes sensors and machine learning models to identify and classify the waste.
+  This mode allows users to sort waste materials into categories such as plastic, metal, paper, and organic. The system utilizes sensors and machine learning models to identify and classify the waste.
 
 - **Actors:**  
   User, Administrator
