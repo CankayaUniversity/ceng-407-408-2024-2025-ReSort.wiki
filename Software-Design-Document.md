@@ -246,7 +246,7 @@ Users can view recycling data and environmental impact metrics through web dashb
 
 #### 3.1.4 Sensor and Machine Learning Design
 
-The Sensor and Machine Learning Design module integrates IoT sensors and machine learning models to automate waste sorting. IoT sensors detect physical properties such as weight, material composition, and metal presence. The system uses YOLO for real-time object detection and advanced image-based classification, ensuring high accuracy in waste categorization.
+The Sensor and Machine Learning Design module integrates IoT sensors and machine learning models to automate waste sorting. IoT sensors detect physical properties such as weight, material composition, and metal presence. The system uses YOLO for real-time object detection and advanced image-based classification, ensuring high accuracy in waste categorization. For waste classification model training, we use LabelImg and Label Studio for annotation, Roboflow for data preprocessing and augmentation, Ultralytics HUB for training and monitoring the YOLOv11 model, and Google Colab for GPU-supported training. These tools streamline dataset preparation, model training, and evaluation.
 
 #### 3.1.5 System Analytics Design
 
