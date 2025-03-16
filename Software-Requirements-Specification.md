@@ -185,7 +185,7 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
    - Integration with cloud platforms for storage and AI processing.
 
 4. **Communication Interfaces**:
-   - Data transmitted via MQTT protocol over Wi-Fi.
+   - Data transmitted via WebSocket over Wi-Fi.
 
 ---
 
