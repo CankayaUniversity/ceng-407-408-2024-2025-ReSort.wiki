@@ -31,7 +31,7 @@ Our mission is to revolutionize recycling by increasing efficiency, reducing hum
 ## 🔑 Key Features
 
 - **IoT Integration**: Sensors detect weight, material type, and other properties of waste.
-- **Machine Learning Models**: Utilizes YOLO and CNN algorithms for high-accuracy waste classification.
+- **Machine Learning Models**: Utilizes YOLO algorithm for high-accuracy waste classification.
 - **User-Friendly Interfaces**:
   - Real-time feedback via dashboards.
   - Recommendations for improving recycling habits.
@@ -58,7 +58,7 @@ ReSort comprises five main modules:
 
 4. **Sensors and Machine Learning**:
    - IoT-enabled sensors for material detection.
-   - YOLO and CNN models for image-based classification.
+   - YOLO model for image-based classification.
 
 5. **System Analytics**:
    - Aggregates and analyzes user data.
@@ -68,10 +68,12 @@ ReSort comprises five main modules:
 
 ## 🔧 Technologies Used
 
-- **Programming Languages**: Python, TensorFlow
+- **Programming Languages**: Python, TensorFlow, React, Node.js
 - **Hardware**: Raspberry Pi, IoT sensors, cameras
-- **Machine Learning Models**: YOLO, CNN
+- **Machine Learning Models**: YOLO
 - **3D Modeling**: Shapr3D
+- **Database**: PostgreSQL
+- **API**: WebSocket
 
 ---
 
