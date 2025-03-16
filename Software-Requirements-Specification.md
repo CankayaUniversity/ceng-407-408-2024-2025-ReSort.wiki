@@ -50,17 +50,26 @@ The **ReSort Intelligent Recycling System** is a comprehensive solution designed
      - Cameras for identifying plastics vs. metals.
 
 2. **Machine Learning Algorithms**:
-   - Utilize advanced models (e.g., YOLO, CNN) for image-based classification.
+   - Utilize advanced models YOLO for image-based classification.
    - Continuously improve through retraining using collected data.
-   - Classify waste into categories such as plastic, metal, glass, and organic waste with >90% accuracy.
+   - Classify waste into categories such as plastic, metal, glass, and organic waste with >70% accuracy.
 
 3. **Cloud-Based Analytics**:
    - Store historical waste data for trend analysis and reporting.
    - Use predictive analytics to forecast waste generation patterns.
 
 4. **User Interfaces**:
-   - **Mobile Application**: Offers real-time feedback on waste sorting, progress tracking, and recycling tips.
    - **Web Dashboard**: Allows municipalities or administrators to view system performance, manage devices, and generate reports.
+
+5. **Data Preprocessing, Labeling, and Model Training**
+
+   - **LabelImg**: Used for manually adding bounding boxes to waste images.
+   - **Label Studio**: Preferred for advanced labeling and data validation processes.
+   - **Roboflow**: Used for data augmentation, format conversion, and preparing the dataset for the model.
+   - **Ultralytics HUB**: Utilized for training, monitoring, and managing the YOLOv11 model.
+   - **Google Colab**: Used for training the YOLOv11 model with GPU support.
+
+   These tools are actively being used in dataset preparation, model training, and evaluation processes.
 
 ### Key Benefits:
 - Reduces manual sorting effort and human error.
@@ -99,10 +108,8 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 ---
 
 ## Tools and Technologies:
-- **Project Management**: Jira or Trello for sprint planning and backlog management.
 - **Version Control**: GitHub for source code management and collaboration.
 - **Collaboration**: Slack or Microsoft Teams for real-time communication.
-- **CI/CD Tools**: Jenkins, CircleCI, or GitHub Actions for automated testing and deployment.
 
 ---
 
@@ -186,7 +193,6 @@ The development of the **ReSort Intelligent Recycling System** will follow the A
 
 1. **User Interfaces**:
    - Web app with interactive dashboards.
-   - Mobile app for real-time notifications.
 
 2. **Hardware Interfaces**:
    - Weight sensors, ultrasonic detectors, and cameras integrated with IoT devices (e.g., Raspberry Pi).
