@@ -40,7 +40,7 @@ This document contains a complete description of the design of the ReSort Intell
    - Aim for a classification accuracy rate of 90% or higher.
 
 3. **User Interfaces**:
-   - Provide real-time feedback via mobile and web dashboards.
+   - Provide real-time feedback via web dashboards.
    - Offer recommendations to improve users' recycling habits.
 
 **Development Environment**:  
@@ -54,7 +54,7 @@ The system will be developed using Python and TensorFlow for machine learning co
 |---------------------------|--------------------------------------------------------------------------------------------------|
 | **IoT (Internet of Things)** | Devices connected via the internet to collect and share data.                                   |
 | **YOLO (You Only Look Once)**         | Real-time object detection and classification algorithm.                                 |
-| **User Interface (UI)**              | The interface (mobile or web) through which users interact with the system.              |
+| **User Interface (UI)**              | The interface (web) through which users interact with the system.              |
 | **Raspberry Pi**                     | A small, cost-effective computer platform used for IoT devices.                          |
 | **SDD (Software Design Document)**   | A document describing the technical design details of the software.                      |
 
@@ -242,7 +242,7 @@ Users interact with the system by placing waste in the designated input area, wh
 
 The Data and Feedback Design module focuses on delivering valuable insights to users. The system provides real-time classification feedback, helping users identify and sort waste more effectively. Additionally, it tracks recycling performance metrics and generates environmental impact reports that highlight the ecological benefits of users' efforts, such as reduced carbon emissions and improved recycling rates.
 
-Users can view recycling data and environmental impact metrics through mobile applications and web dashboards. Feedback reports are automatically generated weekly and monthly, providing insights into recycling habits and areas for improvement.
+Users can view recycling data and environmental impact metrics through web dashboards. Feedback reports are automatically generated weekly and monthly, providing insights into recycling habits and areas for improvement.
 
 #### 3.1.4 Sensor and Machine Learning Design
 
