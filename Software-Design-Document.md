@@ -36,7 +36,7 @@ This document contains a complete description of the design of the ReSort Intell
    - Use high-resolution cameras for image-based analysis.
 
 2. **Machine Learning Modules**:
-   - Utilize YOLO and CNN algorithms to categorize waste.
+   - Utilize YOLO algorithm to categorize waste.
    - Aim for a classification accuracy rate of 90% or higher.
 
 3. **User Interfaces**:
@@ -53,7 +53,6 @@ The system will be developed using Python and TensorFlow for machine learning co
 | **Term**                  | **Definition**                                                                                  |
 |---------------------------|--------------------------------------------------------------------------------------------------|
 | **IoT (Internet of Things)** | Devices connected via the internet to collect and share data.                                   |
-| **CNN (Convolutional Neural Network)** | A machine learning algorithm used for image-based classification.                        |
 | **YOLO (You Only Look Once)**         | Real-time object detection and classification algorithm.                                 |
 | **User Interface (UI)**              | The interface (mobile or web) through which users interact with the system.              |
 | **Raspberry Pi**                     | A small, cost-effective computer platform used for IoT devices.                          |
@@ -225,7 +224,7 @@ The **Waste Environment Design** manages the physical and virtual spaces where u
 
 The **Data and Feedback Design** ensures that users receive actionable insights. Real-time feedback is provided immediately after waste is classified, helping users understand their recycling efforts. Additionally, the system offers performance analytics and environmental impact reports, detailing the amount of waste recycled and the ecological benefits achieved.
 
-The **Sensor and Machine Learning Design** integrates various hardware and software components to automate waste sorting. IoT sensors measure the physical attributes of waste, such as weight, material type, and metal content. Machine learning models like YOLO and CNN process the captured data to classify the waste into predefined categories accurately.
+The **Sensor and Machine Learning Design** integrates various hardware and software components to automate waste sorting. IoT sensors measure the physical attributes of waste, such as weight, material type, and metal content. Machine learning models like YOLO process the captured data to classify the waste into predefined categories accurately.
 
 Finally, the **System Analytics Design** is responsible for aggregating and analyzing all system data. This module securely stores user performance metrics and waste classification data, generating detailed reports for users. It also provides insights into recycling trends, enabling users to improve their practices and contribute to sustainability goals.
 
@@ -247,7 +246,7 @@ Users can view recycling data and environmental impact metrics through mobile ap
 
 #### 3.1.4 Sensor and Machine Learning Design
 
-The Sensor and Machine Learning Design module integrates IoT sensors and machine learning models to automate waste sorting. IoT sensors detect physical properties such as weight, material composition, and metal presence. The system uses YOLO for real-time object detection and CNN for advanced image-based classification, ensuring high accuracy in waste categorization.
+The Sensor and Machine Learning Design module integrates IoT sensors and machine learning models to automate waste sorting. IoT sensors detect physical properties such as weight, material composition, and metal presence. The system uses YOLO for real-time object detection and advanced image-based classification, ensuring high accuracy in waste categorization.
 
 #### 3.1.5 System Analytics Design
 
