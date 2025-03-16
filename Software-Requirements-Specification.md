@@ -238,36 +238,8 @@ This use case diagram outlines the processes involved in an Intelligent Recyclin
 
 ---
 
-### 3.2.2 Maintenance Scheduling and Approval Process
 
-#### Use Case:
-- Predict Maintenance Needs
-- Suggest Schedule
-- Approve Schedule
-
-#### Diagram:
-![image](https://github.com/user-attachments/assets/32885db1-68af-408e-b23c-fffdeaf5694a)
-**Brief Description**:  
-This use case diagram illustrates the Intelligent Recycling System's Maintenance Scheduling Process. The system predicts maintenance needs based on sensor performance or usage data, suggests a schedule for maintenance, and seeks administrator approval for the proposed schedule. The administrator can either confirm or modify the schedule.
-
-#### Initial Step by Step Description:
-
-1. **Predict Maintenance Needs**:  
-   The system continuously monitors the operational status of the recycling components (e.g., sensors, conveyor belts, robotic arms). Based on data like performance logs, error rates, and usage duration, the system predicts when maintenance is required.
-
-2. **Suggest Schedule**:  
-   After identifying maintenance needs, the system generates a proposed schedule. The suggested schedule includes details such as date, time, and the components that require maintenance.
-
-3. **Approve Schedule**:  
-   The administrator reviews the suggested schedule. The administrator can:
-   - Confirm the schedule as it is.
-   - Modify the schedule (e.g., change the date or include additional components).
-
-4. **Confirm/Modify Schedule**:  
-   Once approved or modified, the schedule becomes active, and the system sends notifications for the maintenance process.
-
-
-### 3.2.3 Recycling Workflow and System Monitoring
+### 3.2.2 Recycling Workflow and System Monitoring
 
 #### Use Case:
 - Deposit Waste
@@ -313,7 +285,7 @@ This use case diagram represents the Recycling System Workflow. It involves two 
 
 ---
 
-### 3.2.4 Comprehensive Recycling System Operations
+### 3.2.3 Comprehensive Recycling System Operations
 **Use Case**:
 -	Submit Waste
 -	Classify Waste
@@ -365,7 +337,7 @@ This use case diagram illustrates the core functionalities of the Intelligent Re
 
 ---
 
-### 3.2.5 Integrated Recycling and System Monitoring Workflow
+### 3.2.4 Integrated Recycling and System Monitoring Workflow
 
 #### Use Case:
 - Deposit Waste
@@ -418,10 +390,10 @@ This use case diagram showcases the Recycling System's Functional Workflow, invo
 ### 3.3 Performance Requirements
 
 #### 3.3.1 Accuracy:
-- The classification system must achieve an accuracy rate of 90% or higher under optimal conditions.
+- The classification system must achieve an accuracy rate of 70% or higher under optimal conditions.
 
 #### 3.3.2 Latency:
-- The system should provide classification results within 2 seconds of waste detection.
+- The system should provide classification results within 5-10 seconds of waste detection.
 
 #### 3.3.3 Scalability:
 - Must support up to 10,000 IoT devices operating simultaneously in municipal setups.
@@ -445,14 +417,6 @@ This use case diagram showcases the Recycling System's Functional Workflow, invo
 - User interfaces should be intuitive, requiring minimal training for household users and administrators.
 - Include accessibility features such as voice assistance and high-contrast modes for visually impaired users.
 
-### 3.4.3 Security:
-- Protect user data using AES-256 encryption.
-- Secure communication between IoT devices and cloud servers with SSL/TLS protocols.
-
-### 3.4.4 Maintainability:
-- The system must support over-the-air (OTA) updates for software patches and feature enhancements.
-- Provide detailed logs for troubleshooting and system diagnostics.
-
 ---
 
 ### 3.5 Safety Requirements
@@ -463,13 +427,6 @@ This use case diagram showcases the Recycling System's Functional Workflow, invo
 
 #### 3.5.2 User Safety:
 - Display warnings for hazardous materials, such as batteries or chemicals, to guide users on proper disposal methods.
-
-#### 3.5.3 Data Safety:
-- Ensure user data privacy through GDPR-compliant practices.
-- Allow users to view and delete their stored data upon request.
-
-#### 3.5.4 Emergency Shutdown:
-- The system must include an emergency shutdown feature to deactivate all IoT devices in case of fire, electrical hazards, or other emergencies, ensuring user safety and preventing equipment damage.
 
 ---
 
