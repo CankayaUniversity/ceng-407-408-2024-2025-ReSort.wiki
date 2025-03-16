@@ -247,7 +247,7 @@ This use case diagram represents the Recycling System Workflow. It involves two 
    The recycler deposits waste into the recycling system via an input panel or conveyor mechanism.
 
 2. **Identify Material**:  
-   - **System Action**: The system analyzes the deposited waste using IoT sensors, cameras, and machine learning algorithms. Materials are classified into categories (e.g., plastic, metal, paper, or organic).
+   - **System Action**: The system analyzes the deposited waste using IoT sensors, cameras, and machine learning algorithms. Materials are classified into categories (e.g., plastic, metal, paper, or glass).
 
 3. **Flag Non-Recyclable Items**:  
    - **System Action**: If non-recyclable materials (e.g., hazardous waste) are detected, the system flags them. The flagged items are either separated or an alert is issued for proper disposal.
