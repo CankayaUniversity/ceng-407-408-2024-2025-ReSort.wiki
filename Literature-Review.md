@@ -2,7 +2,7 @@
 
 # Abstract
 
-This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like CNN and YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
+This project aims to develop an Intelligent Recycling System that leverages machine learning and sensor technologies to automate waste classification. By using deep learning models like YOLO alongside sensors such as inductive and moisture detectors, the system can accurately sort waste into metal, plastic, paper, and organic categories. Designed to improve efficiency and reduce manual labor, this system seeks to enhance recycling rates and lower environmental impact. Future research opportunities include advancements in sensor integration, AI-driven data analysis, and applications in smart city projects to create a more sustainable waste management solution.
 
 # 1. Introduction
 
@@ -86,10 +86,6 @@ In our Intelligent Recycling System project, we leverage machine learning algori
 
 Machine learning is primarily used in the waste sorting process for image classification and object recognition. Deep learning algorithms allow for the automatic recognition and classification of waste types, helping make the recycling process more efficient.
 
-### Convolutional Neural Networks (CNN)
-
-- **CNN algorithms** are used to learn the visual features of waste, such as color, shape, or texture, to predict whether the waste is plastic, paper, or metal.
-- **Application Example**: When analyzing an image of waste, the waste sorting system can use a CNN model to accurately determine the category of the waste.
 
 ### YOLO (You Only Look Once)
 
@@ -157,7 +153,7 @@ Various sensor technologies are used to support machine learning algorithms. The
 
 ---
 
-Machine learning algorithms and sensor technologies provide a complementary structure for the intelligent recycling system. While image processing algorithms (such as CNN and YOLO) categorize waste types quickly and accurately, various sensors like metal, moisture, and color sensors detect the physical properties of the waste, supporting enhanced classification accuracy.
+Machine learning algorithms and sensor technologies provide a complementary structure for the intelligent recycling system. While image processing algorithms (YOLO) categorize waste types quickly and accurately, various sensors like metal, moisture, and color sensors detect the physical properties of the waste, supporting enhanced classification accuracy.
 
 This combination provides an effective solution for increasing recycling efficiency, reducing labor costs, and minimizing environmental impacts, especially in large facilities or densely populated cities.
 
@@ -174,8 +170,6 @@ Our Intelligent Recycling System project combines machine learning and sensor te
 - In the future, recycling systems could incorporate sensors with more precise data collection and analysis capabilities. For example, smart sensors that detect the chemical composition of waste or near-infrared (NIR) spectrum analysis technologies could be explored. Such sensors would enable more detailed classification based on the chemical composition of waste types, enhancing accuracy in recycling processes.
 
 ### Improvement of Deep Learning Models
-
-- More complex and advanced learning models could be developed to improve classification accuracy. Specifically, transformer-based models and more sophisticated CNN architectures can more accurately identify waste types in recycling systems. Additionally, developing lightweight AI models that can operate on low-cost hardware would make these systems more widely applicable.
 
 - IoT (Internet of Things) and cloud-based data management can enable remote monitoring and management of recycling systems. Data collected from recycling facilities could be stored in the cloud for analysis, allowing for customized reports for each facility. At the same time, system performance can be monitored, improving waste management processes at each recycling facility.
 
@@ -254,56 +248,42 @@ These future research opportunities promote the use of innovative technologies i
 
 21. D. Kim, J. Park, and S. Choi, "AI and IoT-Based Waste Sorting System Using Convolutional Neural Networks," *IEEE Access*, vol. 10, pp. 106783–106791, 2022. Available: [https://ieeexplore.ieee.org/document/10566174](https://ieeexplore.ieee.org/document/10566174)
 
-22. C. Zhang, J. Li, and W. Zhang, "Machine Learning for Smart Waste Management: A Case Study of CNN-Based Waste Sorting," *IEEE Access*, vol. 8, pp. 141077–141087, 2020. Available: [https://ieeexplore.ieee.org/document/9216746](https://ieeexplore.ieee.org/document/9216746)
+22. Bochkovskiy, A., Wang, C.Y., and Liao, H.Y., "YOLOv4: Optimal speed and accuracy of object detection," *arXiv preprint arXiv:2004.10934*, 2020. Available: [https://doi.org/10.48550/arXiv.2004.10934](https://doi.org/10.48550/arXiv.2004.10934)
 
-23. Bochkovskiy, A., Wang, C.Y., and Liao, H.Y., "YOLOv4: Optimal speed and accuracy of object detection," *arXiv preprint arXiv:2004.10934*, 2020. Available: [https://doi.org/10.48550/arXiv.2004.10934](https://doi.org/10.48550/arXiv.2004.10934)
+23. Fu, C.Y., Liu, W., Ranga, A., Tyagi, A., and Berg, A.C., "DSSD: Deconvolutional single shot detector," *arXiv preprint arXiv:1701.06659*, 2017. Available: [https://doi.org/10.48550/arXiv.1701.06659](https://doi.org/10.48550/arXiv.1701.06659)
 
-24. Fu, C.Y., Liu, W., Ranga, A., Tyagi, A., and Berg, A.C., "DSSD: Deconvolutional single shot detector," *arXiv preprint arXiv:1701.06659*, 2017. Available: [https://doi.org/10.48550/arXiv.1701.06659](https://doi.org/10.48550/arXiv.1701.06659)
+24. Jiao, L., Zhang, F., Liu, F., Yang, S., Li, L., Feng, Z., and Qu, R., "A survey of deep learning-based object detection," *IEEE Access*, vol. 7, pp. 128837–128868, 2019. Available: [https://doi.org/10.1109/ACCESS.2019.2939201](https://doi.org/10.1109/ACCESS.2019.2939201)
 
-25. Girshick, R., "Fast R-CNN," *Proceedings of the IEEE International Conference on Computer Vision*, 2015, pp. 1440–1448.
+25. Khan, A., Sohail, A., Zahoora, U., and Qureshi, A.S., "A survey of the recent architectures of deep convolutional neural networks," *Artificial Intelligence Review*, vol. 53, no. 8, pp. 5455–5516, 2020. Available: [https://doi.org/10.1007/s10462-018-9633-3](https://doi.org/10.1007/s10462-018-9633-3)
 
-26. Han, C., Gao, G., and Zhang, Y., "Real-time small traffic sign detection with revised faster-RCNN," *Multimedia Tools and Applications*, vol. 78, no. 10, pp. 13263–13278, 2019. Available: [https://doi.org/10.1007/s11042-018-6428-0](https://doi.org/10.1007/s11042-018-6428-0)
+26. Lin, T.Y., Dollár, P., Girshick, R., He, K., Hariharan, B., and Belongie, S., "Feature pyramid networks for object detection," *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition*, 2017, pp. 2117–2125.
 
-27. Jiao, L., Zhang, F., Liu, F., Yang, S., Li, L., Feng, Z., and Qu, R., "A survey of deep learning-based object detection," *IEEE Access*, vol. 7, pp. 128837–128868, 2019. Available: [https://doi.org/10.1109/ACCESS.2019.2939201](https://doi.org/10.1109/ACCESS.2019.2939201)
+27. Liu, L., Ouyang, W., Wang, X., Fieguth, P., Chen, J., Liu, X., and Pietikäinen, M., "Deep learning for generic object detection: A survey," *International Journal of Computer Vision*, vol. 128, no. 2, pp. 261–318, 2020. Available: [https://doi.org/10.48550/arXiv.1809.02165](https://doi.org/10.48550/arXiv.1809.02165)
 
-28. Khan, A., Sohail, A., Zahoora, U., and Qureshi, A.S., "A survey of the recent architectures of deep convolutional neural networks," *Artificial Intelligence Review*, vol. 53, no. 8, pp. 5455–5516, 2020. Available: [https://doi.org/10.1007/s10462-018-9633-3](https://doi.org/10.1007/s10462-018-9633-3)
+28. Redmon, J., and Farhadi, A., "YOLOv3: An incremental improvement," *arXiv preprint arXiv:1804.02767*, 2018. Available: [https://doi.org/10.48550/arXiv.1804.02767](https://doi.org/10.48550/arXiv.1804.02767)
 
-29. Lin, T.Y., Dollár, P., Girshick, R., He, K., Hariharan, B., and Belongie, S., "Feature pyramid networks for object detection," *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition*, 2017, pp. 2117–2125.
+29. Simonyan, K., and Zisserman, A., "Very deep convolutional networks for large-scale image recognition," *arXiv preprint arXiv:1409.1556*, 2014. Available: [https://doi.org/10.48550/arXiv.1409.1556](https://doi.org/10.48550/arXiv.1409.1556)
 
-30. Liu, L., Ouyang, W., Wang, X., Fieguth, P., Chen, J., Liu, X., and Pietikäinen, M., "Deep learning for generic object detection: A survey," *International Journal of Computer Vision*, vol. 128, no. 2, pp. 261–318, 2020. Available: [https://doi.org/10.48550/arXiv.1809.02165](https://doi.org/10.48550/arXiv.1809.02165)
+30. Ye, A., Pang, B., Jin, Y., and Cui, J., "A YOLO-based neural network with VAE for intelligent garbage detection and classification," *Proceedings of the 2020 3rd International Conference on Algorithms, Computing and Artificial Intelligence*, 2020, pp. 1–7.
 
-31. Redmon, J., and Farhadi, A., "YOLOv3: An incremental improvement," *arXiv preprint arXiv:1804.02767*, 2018. Available: [https://doi.org/10.48550/arXiv.1804.02767](https://doi.org/10.48550/arXiv.1804.02767)
+31. Zhang, H., and Deng, Q., "Deep learning-based fossil-fuel power plant monitoring in high resolution remote sensing images: A comparative study," *Remote Sensing*, vol. 11, no. 9, p. 1117, 2019. Available: [https://doi.org/10.3390/rs11091117](https://doi.org/10.3390/rs11091117)
 
-32. Simonyan, K., and Zisserman, A., "Very deep convolutional networks for large-scale image recognition," *arXiv preprint arXiv:1409.1556*, 2014. Available: [https://doi.org/10.48550/arXiv.1409.1556](https://doi.org/10.48550/arXiv.1409.1556)
+32. Zhao, Q., Sheng, T., Wang, Y., Tang, Z., Chen, Y., Cai, L., and Ling, H., "M2Det: A single-shot object detector based on multi-level feature pyramid network," *Proceedings of the AAAI Conference on Artificial Intelligence*, vol. 33, pp. 9259–9266, 2019.
 
-33. Wang, C.Y., Liao, H.Y.M., Wu, Y.H., Chen, P.Y., Hsieh, J.W., and Yeh, I.H., "CSPNet: A new backbone that can enhance learning capability of CNN," *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*, 2020, pp. 390–391.
+33. Felzenszwalb, P., McAllester, D., and Ramanan, D., "A discriminatively trained, multiscale, deformable part model," *IEEE Conference on Computer Vision and Pattern Recognition*, 2008, pp. 1–8.
 
-34. Ye, A., Pang, B., Jin, Y., and Cui, J., "A YOLO-based neural network with VAE for intelligent garbage detection and classification," *Proceedings of the 2020 3rd International Conference on Algorithms, Computing and Artificial Intelligence*, 2020, pp. 1–7.
+34. Lin, T.Y., Goyal, P., Girshick, R., He, K., and Dollár, P., "Focal loss for dense object detection," *Proceedings of the IEEE International Conference on Computer Vision*, 2017, pp. 2980–2988.
 
-35. Zhang, H., and Deng, Q., "Deep learning-based fossil-fuel power plant monitoring in high resolution remote sensing images: A comparative study," *Remote Sensing*, vol. 11, no. 9, p. 1117, 2019. Available: [https://doi.org/10.3390/rs11091117](https://doi.org/10.3390/rs11091117)
+35. Voulodimos, A., Doulamis, N., Doulamis, A., and Protopapadakis, E., "Deep learning for computer vision: A brief review," *Computational Intelligence and Neuroscience*, 2018. Available: [https://doi.org/10.1155/2018/7068349](https://doi.org/10.1155/2018/7068349)
 
-36. Zhao, Q., Sheng, T., Wang, Y., Tang, Z., Chen, Y., Cai, L., and Ling, H., "M2Det: A single-shot object detector based on multi-level feature pyramid network," *Proceedings of the AAAI Conference on Artificial Intelligence*, vol. 33, pp. 9259–9266, 2019.
+36. Sak, H., Senior, A., Rao, K., and Beaufays, F., "Fast and accurate recurrent neural network acoustic models for speech recognition," *arXiv preprint arXiv:1507.06947*, 2015. Available: [https://doi.org/10.48550/arXiv.1507.06947](https://doi.org/10.48550/arXiv.1507.06947)
 
-37. Felzenszwalb, P., McAllester, D., and Ramanan, D., "A discriminatively trained, multiscale, deformable part model," *IEEE Conference on Computer Vision and Pattern Recognition*, 2008, pp. 1–8.
+37. Sermanet, P., Eigen, D., Zhang, X., Mathieu, M., Fergus, R., and LeCun, Y., "OverFeat: Integrated recognition, localization and detection using convolutional networks," *arXiv preprint arXiv:1312.6229*, 2013. Available: [https://doi.org/10.48550/arXiv.1312.6229](https://doi.org/10.48550/arXiv.1312.6229)
 
-38. He, K., Zhang, X., Ren, S., and Sun, J., "Faster R-CNN: Towards real-time object detection with region proposal networks," *Advances in Neural Information Processing Systems*, vol. 28, 2015, pp. 91–99.
+38. Hossain, S., and Lee, D.J., "Deep learning-based real-time multiple-object detection and tracking from aerial imagery via a flying robot with GPU-based embedded devices," *Sensors*, vol. 19, no. 15, p. 3371, 2019. Available: [https://doi.org/10.3390/s19153371](https://doi.org/10.3390/s19153371)
 
-39. Lin, T.Y., Goyal, P., Girshick, R., He, K., and Dollár, P., "Focal loss for dense object detection," *Proceedings of the IEEE International Conference on Computer Vision*, 2017, pp. 2980–2988.
+39. Liu, W., Anguelov, D., Erhan, D., Szegedy, C., Reed, S., Fu, C.Y., and Berg, A.C., "SSD: Single shot multibox detector," *European Conference on Computer Vision*, 2016, pp. 21–37. Available: [https://doi.org/10.48550/arXiv.1512.02325](https://doi.org/10.48550/arXiv.1512.02325)
 
-40. Voulodimos, A., Doulamis, N., Doulamis, A., and Protopapadakis, E., "Deep learning for computer vision: A brief review," *Computational Intelligence and Neuroscience*, 2018. Available: [https://doi.org/10.1155/2018/7068349](https://doi.org/10.1155/2018/7068349)
+40. Everingham, M., Eslami, S.A., Van Gool, L., Williams, C.K., Winn, J., and Zisserman, A., "The Pascal Visual Object Classes Challenge: A retrospective," *International Journal of Computer Vision*, vol. 111, no. 1, pp. 98–136, 2015. Available: [https://doi.org/10.1007/s11263-014-0733-5](https://doi.org/10.1007/s11263-014-0733-5)
 
-41. Wei, H., and Kehtarnavaz, N., "Semi-supervised faster RCNN-based person detection and load classification for far field video surveillance," *Machine Learning and Knowledge Extraction*, vol. 1, no. 3, pp. 756–767, 2019.
-
-42. Sak, H., Senior, A., Rao, K., and Beaufays, F., "Fast and accurate recurrent neural network acoustic models for speech recognition," *arXiv preprint arXiv:1507.06947*, 2015. Available: [https://doi.org/10.48550/arXiv.1507.06947](https://doi.org/10.48550/arXiv.1507.06947)
-
-43. Sermanet, P., Eigen, D., Zhang, X., Mathieu, M., Fergus, R., and LeCun, Y., "OverFeat: Integrated recognition, localization and detection using convolutional networks," *arXiv preprint arXiv:1312.6229*, 2013. Available: [https://doi.org/10.48550/arXiv.1312.6229](https://doi.org/10.48550/arXiv.1312.6229)
-
-44. Shi, Y., Li, Y., Wei, X., and Zhou, Y., "A faster-RCNN based chemical fiber paper tube defect detection method," *2017 5th International Conference on Enterprise Systems (ES)*, 2017, pp. 173–177. Available: [https://doi.org/10.1109/ES.2017.35](https://doi.org/10.1109/ES.2017.35)
-
-45. Hossain, S., and Lee, D.J., "Deep learning-based real-time multiple-object detection and tracking from aerial imagery via a flying robot with GPU-based embedded devices," *Sensors*, vol. 19, no. 15, p. 3371, 2019. Available: [https://doi.org/10.3390/s19153371](https://doi.org/10.3390/s19153371)
-
-46. Liu, W., Anguelov, D., Erhan, D., Szegedy, C., Reed, S., Fu, C.Y., and Berg, A.C., "SSD: Single shot multibox detector," *European Conference on Computer Vision*, 2016, pp. 21–37. Available: [https://doi.org/10.48550/arXiv.1512.02325](https://doi.org/10.48550/arXiv.1512.02325)
-
-47. Everingham, M., Eslami, S.A., Van Gool, L., Williams, C.K., Winn, J., and Zisserman, A., "The Pascal Visual Object Classes Challenge: A retrospective," *International Journal of Computer Vision*, vol. 111, no. 1, pp. 98–136, 2015. Available: [https://doi.org/10.1007/s11263-014-0733-5](https://doi.org/10.1007/s11263-014-0733-5)
-
-48. Viola, P., and Jones, M.J., "Robust real-time face detection," *International Journal of Computer Vision*, vol. 57, no. 2, pp. 137–154, 2004. Available: [https://doi.org/10.1023/B.0000013087.49260.fb](https://doi.org/10.1023/B.0000013087.49260.fb)
+41. Viola, P., and Jones, M.J., "Robust real-time face detection," *International Journal of Computer Vision*, vol. 57, no. 2, pp. 137–154, 2004. Available: [https://doi.org/10.1023/B.0000013087.49260.fb](https://doi.org/10.1023/B.0000013087.49260.fb)
