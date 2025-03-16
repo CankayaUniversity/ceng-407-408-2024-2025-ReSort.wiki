@@ -68,12 +68,13 @@ ReSort comprises five main modules:
 
 ## 🔧 Technologies Used
 
-- **Programming Languages**: Python, TensorFlow, React, Node.js, C++
+- **Programming Languages**: Python, React, Node.js, C++
 - **Hardware**: Raspberry Pi, IoT sensors, cameras
 - **Machine Learning Models**: YOLO
 - **3D Modeling**: Shapr3D
 - **Database**: PostgreSQL
 - **API**: WebSocket
+- **Tools**: LabelImg, Label Studio, Roboflow, Ultralytics HUB, Google Colab
 
 ---
 
