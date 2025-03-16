@@ -61,15 +61,6 @@ The **ReSort Intelligent Recycling System** is a comprehensive solution designed
 4. **User Interfaces**:
    - **Web Dashboard**: Allows municipalities or administrators to view system performance, manage devices, and generate reports.
 
-5. **Data Preprocessing, Labeling, and Model Training**
-
-   - **LabelImg**: Used for manually adding bounding boxes to waste images.
-   - **Label Studio**: Preferred for advanced labeling and data validation processes.
-   - **Roboflow**: Used for data augmentation, format conversion, and preparing the dataset for the model.
-   - **Ultralytics HUB**: Utilized for training, monitoring, and managing the YOLOv11 model.
-   - **Google Colab**: Used for training the YOLOv11 model with GPU support.
-
-   These tools are actively being used in dataset preparation, model training, and evaluation processes.
 
 ### Key Benefits:
 - Reduces manual sorting effort and human error.
