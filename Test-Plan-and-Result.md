@@ -199,13 +199,11 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 ### Waste Sorting Mechanism (WM)
 #### Subfeatures to be tested
 - Conveyor Belt Mechanism (WM.CB)
-- Sorting Arm Positioning (WM.AP)
 
 #### Test Cases
 | TC ID   | Requirements | Priority | Scenario Description |
 |---------|--------------|----------|----------------------|
 | WM.CB.01 | 6.1 | M | Conveyor directs item to correct bin based on classification |
-| WM.AP.01 | 6.2 | M | Test sorting arm movement and positioning |
 
 ---
 
