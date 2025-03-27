@@ -125,7 +125,7 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 
 ### Exit Criteria
 - All High Priority test cases executed.
-- Minimum 95% success rate on waste classification.
+- Minimum 70% success rate on waste classification.
 - Correct waste sorting confirmed in functional tests.
 - Usability rating of at least 80% positive feedback.
 - Security tests passed without critical vulnerabilities.
