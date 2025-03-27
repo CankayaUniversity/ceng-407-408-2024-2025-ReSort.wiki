@@ -133,7 +133,7 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 ---
 
 ## REFERENCES
-- *Intelligent_Recycling_SRS_V1.0, March 2025*
+- [ReSort-SRS.pdf](https://github.com/user-attachments/files/18048291/ReSort-SRS.pdf), March 2025*
 
 ---
 
