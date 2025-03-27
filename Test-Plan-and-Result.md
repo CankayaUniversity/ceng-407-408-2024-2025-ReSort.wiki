@@ -228,7 +228,6 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 *Purpose:* Validate model accuracy with test dataset  
 *Requirements:* 3.6  
 *Priority:* High  
-*Estimated Time Needed:* 10 Minutes  
 *Dependency:* YOLOv11 model trained and deployed  
 
 *Setup:*  
@@ -247,7 +246,6 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 *Purpose:* Evaluate confusion matrix of classification  
 *Requirements:* 3.7  
 *Priority:* Medium  
-*Estimated Time Needed:* 10 Minutes  
 *Dependency:* YOLOv11 test results generated  
 
 *Setup:*  
@@ -266,7 +264,6 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 *Purpose:* Analyze false positives and false negatives  
 *Requirements:* 3.8  
 *Priority:* Medium  
-*Estimated Time Needed:* 15 Minutes  
 *Dependency:* Confusion matrix calculated  
 
 *Setup:*  
