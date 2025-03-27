@@ -10,13 +10,14 @@
 
 ## INTELLIGENT RECYCLING SYSTEM
 
-*[Ahmet Eren Bostan] 202011018*
-*[Ömer Elmas] 202011209* 
-*[Emre Can Erkul] 202011007* 
-*[Fırat Can Ağa] 202011080* 
-*[Fatih Cumhur Öğütçü]  202011004*
+*[Ahmet Eren Bostan] 202011018*  
+*[Ömer Elmas] 202011209*  
+*[Emre Can Erkul] 202011007*  
+*[Fırat Can Ağa] 202011080*  
+*[Fatih Cumhur Öğütçü] 202011004*  
 
 *Advisor: [Abdül Kadir Görür]*
+
 
 ---
 
