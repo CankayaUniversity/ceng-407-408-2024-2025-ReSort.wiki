@@ -225,27 +225,102 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 
 ## DETAILED TEST CASES
 
-### YO.AC.01
-*Purpose:* Validate model accuracy with test dataset  
-*Requirements:* 3.6  
+### YO.PL.01
+*Purpose:* Detect plastic waste correctly  
+*Requirements:* 3.1  
 *Priority:* High  
-*Dependency:* YOLOv11 model trained and deployed  
+*Dependency:* YOLOv11 model trained with plastic class  
 
 *Setup:*  
-- Load test dataset (plastic, metal, paper, organic, glass)
+- Load sample images containing plastic waste
 
 *Procedure:*  
-- [A01] Run test dataset through YOLOv11 model.  
-- [V01] Compare model predictions with ground truth labels.  
+- [A01] Run YOLOv11 on plastic images.  
+- [V01] Verify detection includes correct plastic labels and bounding boxes.  
+
+*Cleanup:*  
+- Log detection confidence scores and bounding box coordinates.
+
+---
+
+### YO.MT.01
+*Purpose:* Detect metal waste correctly  
+*Requirements:* 3.2  
+*Priority:* High  
+*Dependency:* YOLOv11 model trained with metal class  
+
+*Setup:*  
+- Load sample images containing metal waste
+
+*Procedure:*  
+- [A01] Run YOLOv11 on metal images.  
+- [V01] Confirm model detects metal items accurately.
+
+ 
 
 *Cleanup:*  
 - Generate accuracy report.
 
 ---
 
+### YO.GL.01
+*Purpose:* Detect glass waste correctly  
+*Requirements:* 3.3  
+*Priority:* Medium
+*Dependency:* YOLOv11 model includes glass category  
+
+*Setup:*  
+- Provide test images with glass waste
+
+*Procedure:*  
+- [A01] Execute model inference on glass images.
+- [V01] Check that glass objects are correctly identified.
+
+*Cleanup:*  
+- Note any missed or misclassified glass items.
+
+---
+
+### YO.PP.01
+*Purpose:* Detect paper waste correctly
+*Requirements:* 3.4  
+*Priority:* Medium
+*Dependency:* YOLOv11 model supports paper class  
+
+*Setup:*  
+- Select images featuring paper waste
+
+*Procedure:*  
+- [A01] Perform detection using YOLOv11..
+- [V01] Validate accurate classification of paper objects.
+
+*Cleanup:*  
+- Record results and annotate errors if any.
+
+
+---
+
+### YO.AC.01
+*Purpose:* Detect plastic waste correctly  
+*Requirements:* 3.5  
+*Priority:* High  
+*Dependency:* YOLOv11 model trained with plastic class  
+
+*Setup:*  
+- Load sample images containing plastic waste
+
+*Procedure:*  
+- [A01] Run YOLOv11 on plastic images.  
+- [V01] Verify detection includes correct plastic labels and bounding boxes.  
+
+*Cleanup:*  
+- Log detection confidence scores and bounding box coordinates.
+
+---
+
 ### YO.CM.01
 *Purpose:* Evaluate confusion matrix of classification  
-*Requirements:* 3.7  
+*Requirements:* 3.6  
 *Priority:* Medium  
 *Dependency:* YOLOv11 test results generated  
 
@@ -276,3 +351,204 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 
 *Cleanup:*  
 - Propose model improvements.
+
+-----------
+
+### RPi.INF.01
+*Purpose:* Trigger YOLOv11 model on Raspberry Pi and return result  
+*Requirements:* 4.1 
+*Priority:* High
+*Dependency:* YOLOv11 model deployed on Raspberry Pi  
+
+*Setup:*  
+- Raspberry Pi booted and camera connected
+- YOLOv11 inference script ready
+
+*Procedure:*  
+- [A01] Trigger image capture via control signal
+- [A02] Run YOLOv11 inference on captured image
+- [V01] Validate detection result is returned successfully
+
+*Cleanup:*  
+- Log inference response and timing.
+
+---
+
+### RPi.CAM.01
+*Purpose:* Validate camera initialization and image capture
+*Requirements:* 4.2 
+*Priority:* Medium  
+*Dependency:* Camera connected and powered 
+
+*Setup:*  
+- Raspberry Pi with camera module connected
+
+*Procedure:*  
+- [A01] Initialize camera via test script.
+- [A02] Capture image
+- [V01] Verify image is saved/displayed correctly 
+
+*Cleanup:*  
+- Delete captured test images.
+
+---
+
+### RPi.GPIO.01
+*Purpose:* Test GPIO pin response for sensor communication  
+*Requirements:* 4.3 
+*Priority:* Medium  
+*Dependency:* Sensors connected to GPIO pins  
+
+*Setup:*  
+- Connect mock sensors or test circuits to GPIO pins
+
+*Procedure:*  
+- [A01] Send/receive signal on GPIO pins.  
+- [V01] Verify correct read/write operation.  
+
+*Cleanup:*  
+- Propose model improvements.
+
+---
+
+### ARD.PS.01
+*Purpose:* Detect object presence with proximity sensor  
+*Requirements:* 5.1  
+*Priority:* High
+*Dependency:* Arduino board and proximity sensor connected  
+
+*Setup:*  
+- Place object in proximity range
+
+*Procedure:*  
+- [A01] Monitor sensor output.  
+- [V01] Validate detection triggers correct signal.  
+
+*Cleanup:*  
+- Propose model improvements.
+
+---
+
+### ARD.SV.01
+*Purpose:* Activate servo motor for sorting
+*Requirements:* 5.2  
+*Priority:* Medium  
+*Dependency:* Servo motor connected and powered  
+
+*Setup:*  
+- System idle and item detected
+
+*Procedure:*  
+- [A01] Send activation signal to servo.  
+- [V01] Validate movement to correct bin position.  
+
+*Cleanup:*  
+- Reset motor to neutral position.
+
+---
+
+### ARD.MS.01
+*Purpose:* Detect metal object and signal system correctly.  
+*Requirements:* 5.3  
+*Priority:* Medium  
+*Dependency:* Metal sensor connected  
+
+*Setup:*  
+- Place metal item near sensor
+
+*Procedure:*  
+- [A01] Monitor sensor output.  
+- [V01] Validate correct system signaling.  
+
+*Cleanup:*  
+- Log detection output.
+
+---
+
+### ARD.MD.01
+*Purpose:* Test motor speed and direction control.  
+*Requirements:* 5.4  
+*Priority:* Medium  
+*Dependency:* Motor driver and DC motor connected  
+
+*Setup:*  
+- Load test firmware to Arduino
+
+*Procedure:*  
+- [A01] Send speed and direction commands.  
+- [V01] Validate motor rotates accordingly.  
+
+*Cleanup:*  
+- Stop and reset motor.
+
+---
+
+### WM.CB.01
+*Purpose:* Conveyor directs item to correct bin based on classification. 
+*Requirements:* 6.1  
+*Priority:* Medium  
+*Dependency:* Fully integrated system with actuators  
+
+*Setup:*  
+- Item placed on conveyor belt
+
+*Procedure:*  
+- [A01] Run classification and sorting routine.  
+- [V01] Observe if item moves to correct bin.  
+
+*Cleanup:*  
+- Reset conveyor for next item.
+
+---
+
+### UX.US.01
+*Purpose:* Evaluate usability with end users  
+*Requirements:* 7.1  
+*Priority:* High
+*Dependency:* UI functional and accessible  
+
+*Setup:*  
+- Conduct usability testing session with test users
+
+*Procedure:*  
+- [A01] Ask users to complete waste sorting task.  
+- [V01] Collect feedback on interface clarity and ease of use.  
+
+*Cleanup:*  
+- Summarize findings in usability report.
+
+---
+
+### UX.TE.01
+*Purpose:* Measure time-to-task efficiency  
+*Requirements:* 7.2  
+*Priority:* Medium  
+*Dependency:* Interface deployed  
+
+*Setup:*  
+- Set stopwatch or log interaction timing
+
+*Procedure:*  
+- [A01] Instruct user to perform sorting or monitoring task.  
+- [V01] Record task completion time.  
+
+*Cleanup:*  
+- Compare with baseline targets.
+
+---
+
+### UX.ER.01
+*Purpose:* Test error messages and system feedback  
+*Requirements:* 7.3  
+*Priority:* Medium  
+*Dependency:* Error handling implemented in UI  
+
+*Setup:*  
+- Simulate invalid inputs and system failures
+
+*Procedure:*  
+- [A01] Trigger known error conditions.  
+- [V01] Verify appropriate error messages and guidance displayed.  
+
+*Cleanup:*  
+- Reset error states and retry flows.
