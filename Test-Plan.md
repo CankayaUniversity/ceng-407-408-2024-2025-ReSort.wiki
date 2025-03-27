@@ -158,10 +158,9 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 | YO.MT.01 | 3.2 | H | Detect metal waste correctly |
 | YO.GL.01 | 3.3 | M | Detect glass waste correctly |
 | YO.PP.01 | 3.4 | M | Detect paper waste correctly |
-| YO.OG.01 | 3.5 | M | Detect organic waste correctly |
-| YO.AC.01 | 3.6 | H | Validate model accuracy with test dataset |
-| YO.CM.01 | 3.7 | M | Evaluate confusion matrix of classification |
-| YO.FP.01 | 3.8 | M | Analyze false positives and false negatives |
+| YO.AC.01 | 3.5 | H | Validate model accuracy with test dataset |
+| YO.CM.01 | 3.6 | M | Evaluate confusion matrix of classification |
+| YO.FP.01 | 3.7 | M | Analyze false positives and false negatives |
 
 ---
 
@@ -338,7 +337,7 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 
 ### YO.FP.01
 *Purpose:* Analyze false positives and false negatives  
-*Requirements:* 3.8  
+*Requirements:* 3.7  
 *Priority:* Medium  
 *Dependency:* Confusion matrix calculated  
 
