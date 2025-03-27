@@ -63,7 +63,7 @@
 ---
 
 ### Overview
-The Intelligent Recycling System is an embedded solution utilizing machine learning (YOLOv11), Raspberry Pi, Arduino-based sensors, and actuators to classify and separate waste into categories such as plastic, metal, paper, organic, and glass.
+This test plan was prepared to evaluate the functionality and accuracy of the waste separation system developed within the scope of the Resort project. The project covers data collection, classification, recording and interface display processes.
 
 ---
 
