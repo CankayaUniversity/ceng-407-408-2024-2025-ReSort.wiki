@@ -133,7 +133,8 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 ---
 
 ## REFERENCES
-- [ReSort-SRS.pdf](https://github.com/user-attachments/files/18048291/ReSort-SRS.pdf), March 2025*
+- [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-ReSort/wiki/Software-Requirements-Specification) March 2025*
+- [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-ReSort/wiki/Software-Design-Document)
 
 ---
 
