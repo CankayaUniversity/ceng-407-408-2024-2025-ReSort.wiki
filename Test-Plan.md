@@ -146,7 +146,6 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 - Metal Detection (YO.MT)
 - Glass Detection (YO.GL)
 - Paper Detection (YO.PP)
-- Organic Detection (YO.OG)
 - Model Accuracy Testing (YO.AC)
 - Confusion Matrix Evaluation (YO.CM)
 - False Positive/Negative Analysis (YO.FP)
@@ -299,23 +298,6 @@ Test case passes if all expected outcomes are met without errors. A failure is r
 
 ---
 
-### YO.AC.01
-*Purpose:* Detect plastic waste correctly  
-*Requirements:* 3.5  
-*Priority:* High  
-*Dependency:* YOLOv11 model trained with plastic class  
-
-*Setup:*  
-- Load sample images containing plastic waste
-
-*Procedure:*  
-- [A01] Run YOLOv11 on plastic images.  
-- [V01] Verify detection includes correct plastic labels and bounding boxes.  
-
-*Cleanup:*  
-- Log detection confidence scores and bounding box coordinates.
-
----
 
 ### YO.CM.01
 *Purpose:* Evaluate confusion matrix of classification  
