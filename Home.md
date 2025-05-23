@@ -13,6 +13,7 @@ ReSort is an innovative recycling solution leveraging IoT and machine learning t
 - [Project Website](https://bostanahmeteren.wixsite.com/resort)
 - [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-ReSort/blob/main/Documents/ReSort-SDD.pdf)
 - [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-ReSort/blob/main/Documents/ReSort-Workplan.png)
+- [Demo Video](https://youtube.com/shorts/ZDj_PmXl2dI?feature=share)
 
 ---
 
